@@ -416,19 +416,6 @@
           "url": ""
         },
         {
-          "id": "notion:41a0b1bd-6791-8199-931f-dd53fc3320aa",
-          "source": "clubs",
-          "category": "Club events",
-          "title": "Post-Thanksgiving Dinner: Indonesian & Southeast Asian Night",
-          "start": "2026-11-29T00:00:00.000Z",
-          "end": "2026-11-29T02:00:00.000Z",
-          "allDay": false,
-          "description": "Thanksgiving isn’t over yet! Join IACT and ASEAN & Friends for a cozy post-Thanksgiving dinner celebrating food and friendship from Indonesia and Southeast Asia. Enjoy a selection of Indonesian dishes, share your own favorite dish, and stay for a fun game with a small prize for the winner. Whether you’re from the region or just curious about its flavors, everyone is welcome. Come hungry and bring a friend!",
-          "location": "26th Floor, The House @ Cornell Tech",
-          "organizer": "",
-          "url": ""
-        },
-        {
           "id": "notion:41d0b1bd-6791-8171-9f78-eaa8b852e735",
           "source": "clubs",
           "category": "Club events",
@@ -455,19 +442,6 @@
           "url": ""
         },
         {
-          "id": "notion:41f0b1bd-6791-81ad-a1b3-ee3b6832d6d7",
-          "source": "clubs",
-          "category": "Club events",
-          "title": "Post-Thanksgiving Dinner: Indonesian & Southeast Asian Night",
-          "start": "2026-11-29T00:00:00.000Z",
-          "end": "2026-11-29T02:00:00.000Z",
-          "allDay": false,
-          "description": "Thanksgiving isn’t over yet! Join IACT and ASEAN & Friends for a cozy post-Thanksgiving dinner celebrating food and friendship from Indonesia and Southeast Asia. Enjoy a selection of Indonesian dishes, share your own favorite dish, and stay for a fun game with a small prize for the winner. Whether you’re from the region or just curious about its flavors, everyone is welcome. Come hungry and bring a friend!",
-          "location": "26th Floor, The House @ Cornell Tech",
-          "organizer": "",
-          "url": ""
-        },
-        {
           "id": "notion:4230b1bd-6791-816b-844c-f0a24d92d2c4",
           "source": "clubs",
           "category": "Club events",
@@ -482,17 +456,17 @@
         }
       ],
       "window": {
-        "start": "2026-08-27T17:00:28.279Z",
-        "end": "2027-12-30T17:00:28.279Z"
+        "start": "2026-08-31T07:57:27.642Z",
+        "end": "2028-01-03T07:57:27.642Z"
       },
       "excludedCount": 0,
-      "updatedAt": "2026-11-25T17:00:28.279Z",
+      "updatedAt": "2026-11-29T07:57:27.642Z",
       "coverage": {
         "version": 1,
-        "eventCount": 6,
-        "upcomingCount": 6,
-        "previousUpcomingCount": 5,
-        "comparedThrough": "2027-12-29T01:04:20.214Z",
+        "eventCount": 4,
+        "upcomingCount": 4,
+        "previousUpcomingCount": 4,
+        "comparedThrough": "2027-12-30T17:00:28.279Z",
         "warnings": []
       }
     },
@@ -566,37 +540,20 @@
       }
     },
     "student-affairs": {
-      "events": [
-        {
-          "id": "student-affairs:9cd14cf60c89290ea08f96af97ed873b9102026_12:30:25_PM@campusgroups.com",
-          "source": "student-affairs",
-          "category": "School events",
-          "title": "Frozen Apple Hockey Game",
-          "start": "2026-11-28T17:00:00.000Z",
-          "end": "2026-11-28T20:00:00.000Z",
-          "allDay": false,
-          "description": "Get discounted student tickets for the 2026 Frozen Apple Hockey Game at Madison Square Garden! Cornell Big Red vs. Maine Black Bears is taking place on Saturday, November 28 at 12pm! \n\nTo reserve discount tickets in the Cornell Tech section of seats:\n- Use the Register link on this page\n- Access using your netID email\n- To select tickets, don't use the seating chart. Instead select \"Other Categories\" - \"Cornell Tech - Section 227\"\n\nReserve with this link to sit in a designated Cornell Tech seating area at discounted rates. Be sure to make the reservation with your Cornell NetID.\n\n*Advertised on behalf of Cornell Athletics Ticketing. Cornell Tech Student Affairs does not have ownership over this event.\n---\nEvent Details: https://cornelltech.campusgroups.com/rsvp?id=2133001",
-          "location": "See event page for location",
-          "url": "https://cornelltech.campusgroups.com/rsvp?id=2133001",
-          "audienceTags": [],
-          "departmentAcronyms": [
-            "CTSAA"
-          ]
-        }
-      ],
+      "events": [],
       "fetchedCount": 18,
       "window": {
-        "start": "2026-08-26T10:25:25.342Z",
-        "end": "2027-12-29T10:25:25.342Z"
+        "start": "2026-08-31T07:57:27.642Z",
+        "end": "2028-01-03T07:57:27.642Z"
       },
       "excludedCount": 0,
-      "updatedAt": "2026-11-24T10:25:25.342Z",
+      "updatedAt": "2026-11-29T07:57:27.642Z",
       "coverage": {
         "version": 1,
-        "eventCount": 1,
-        "upcomingCount": 1,
-        "previousUpcomingCount": 1,
-        "comparedThrough": "2027-12-25T07:45:20.875Z",
+        "eventCount": 0,
+        "upcomingCount": 0,
+        "previousUpcomingCount": 0,
+        "comparedThrough": "2027-12-29T10:25:25.342Z",
         "warnings": []
       }
     },
@@ -618,38 +575,21 @@
             "CTSAA"
           ],
           "detailsRedacted": true
-        },
-        {
-          "id": "student-affairs:9cd14cf60c89290ea08f96af97ed873b9102026_12:30:25_PM@campusgroups.com",
-          "source": "student-affairs",
-          "category": "School events",
-          "title": "Frozen Apple Hockey Game",
-          "start": "2026-11-28T17:00:00.000Z",
-          "end": "2026-11-28T20:00:00.000Z",
-          "allDay": false,
-          "description": "See the official event page for details, eligibility, and registration. Cornell sign-in may be required.",
-          "location": "See event page for location",
-          "url": "https://cornelltech.campusgroups.com/rsvp?id=2133001",
-          "audienceTags": [],
-          "departmentAcronyms": [
-            "CTSAA"
-          ],
-          "detailsRedacted": true
         }
       ],
       "fetchedCount": 19,
       "excludedCount": 0,
       "window": {
-        "start": "2026-08-28T08:53:46.054Z",
-        "end": "2027-12-31T08:53:46.054Z"
+        "start": "2026-08-31T07:57:27.642Z",
+        "end": "2028-01-03T07:57:27.642Z"
       },
-      "updatedAt": "2026-11-26T08:53:46.054Z",
+      "updatedAt": "2026-11-29T07:57:27.642Z",
       "coverage": {
         "version": 1,
-        "eventCount": 2,
-        "upcomingCount": 2,
-        "previousUpcomingCount": 2,
-        "comparedThrough": "2027-12-29T10:25:25.342Z",
+        "eventCount": 1,
+        "upcomingCount": 1,
+        "previousUpcomingCount": 1,
+        "comparedThrough": "2027-12-31T08:53:46.054Z",
         "warnings": []
       }
     },
@@ -2246,6 +2186,23 @@
         "url": ""
       }
     },
+    "calendar-archive-v1:clubs:notion%3A41a0b1bd-6791-8199-931f-dd53fc3320aa": {
+      "source": "clubs",
+      "archivedAt": "2026-11-29T07:57:27.642Z",
+      "event": {
+        "id": "notion:41a0b1bd-6791-8199-931f-dd53fc3320aa",
+        "source": "clubs",
+        "category": "Club events",
+        "title": "Post-Thanksgiving Dinner: Indonesian & Southeast Asian Night",
+        "start": "2026-11-29T00:00:00.000Z",
+        "end": "2026-11-29T02:00:00.000Z",
+        "allDay": false,
+        "description": "Thanksgiving isn’t over yet! Join IACT and ASEAN & Friends for a cozy post-Thanksgiving dinner celebrating food and friendship from Indonesia and Southeast Asia. Enjoy a selection of Indonesian dishes, share your own favorite dish, and stay for a fun game with a small prize for the winner. Whether you’re from the region or just curious about its flavors, everyone is welcome. Come hungry and bring a friend!",
+        "location": "26th Floor, The House @ Cornell Tech",
+        "organizer": "",
+        "url": ""
+      }
+    },
     "calendar-archive-v1:clubs:notion%3A41a0b1bd-6791-81b6-a65c-e2df6aba689c": {
       "source": "clubs",
       "archivedAt": "2026-11-24T01:04:20.214Z",
@@ -2278,6 +2235,23 @@
         "location": "The House",
         "organizer": "",
         "url": "https://docs.google.com/forms/d/e/1FAIpQLSdpukIh1bEIUCbXAJU2TO_9LmPUZJnvc6jpdX8W5nMd7RROOA/viewform?usp=dialog"
+      }
+    },
+    "calendar-archive-v1:clubs:notion%3A41f0b1bd-6791-81ad-a1b3-ee3b6832d6d7": {
+      "source": "clubs",
+      "archivedAt": "2026-11-29T07:57:27.642Z",
+      "event": {
+        "id": "notion:41f0b1bd-6791-81ad-a1b3-ee3b6832d6d7",
+        "source": "clubs",
+        "category": "Club events",
+        "title": "Post-Thanksgiving Dinner: Indonesian & Southeast Asian Night",
+        "start": "2026-11-29T00:00:00.000Z",
+        "end": "2026-11-29T02:00:00.000Z",
+        "allDay": false,
+        "description": "Thanksgiving isn’t over yet! Join IACT and ASEAN & Friends for a cozy post-Thanksgiving dinner celebrating food and friendship from Indonesia and Southeast Asia. Enjoy a selection of Indonesian dishes, share your own favorite dish, and stay for a fun game with a small prize for the winner. Whether you’re from the region or just curious about its flavors, everyone is welcome. Come hungry and bring a friend!",
+        "location": "26th Floor, The House @ Cornell Tech",
+        "organizer": "",
+        "url": ""
       }
     },
     "calendar-archive-v1:ctsg:notion%3A3f40b1bd-6791-804d-bfba-d80ecab5361f": {
@@ -2647,6 +2621,27 @@
         "audienceTags": [
           "JCTMBA'27"
         ],
+        "departmentAcronyms": [
+          "CTSAA"
+        ],
+        "detailsRedacted": true
+      }
+    },
+    "calendar-archive-v1:student-affairs-students:student-affairs%3A9cd14cf60c89290ea08f96af97ed873b9102026_12%3A30%3A25_PM%40campusgroups.com": {
+      "source": "student-affairs-students",
+      "archivedAt": "2026-11-29T07:57:27.642Z",
+      "event": {
+        "id": "student-affairs:9cd14cf60c89290ea08f96af97ed873b9102026_12:30:25_PM@campusgroups.com",
+        "source": "student-affairs",
+        "category": "School events",
+        "title": "Frozen Apple Hockey Game",
+        "start": "2026-11-28T17:00:00.000Z",
+        "end": "2026-11-28T20:00:00.000Z",
+        "allDay": false,
+        "description": "See the official event page for details, eligibility, and registration. Cornell sign-in may be required.",
+        "location": "See event page for location",
+        "url": "https://cornelltech.campusgroups.com/rsvp?id=2133001",
+        "audienceTags": [],
         "departmentAcronyms": [
           "CTSAA"
         ],
@@ -3141,6 +3136,26 @@
         "sourceCategories": {
           "student-affairs": "School events"
         }
+      }
+    },
+    "calendar-archive-v1:student-affairs:student-affairs%3A9cd14cf60c89290ea08f96af97ed873b9102026_12%3A30%3A25_PM%40campusgroups.com": {
+      "source": "student-affairs",
+      "archivedAt": "2026-11-29T07:57:27.642Z",
+      "event": {
+        "id": "student-affairs:9cd14cf60c89290ea08f96af97ed873b9102026_12:30:25_PM@campusgroups.com",
+        "source": "student-affairs",
+        "category": "School events",
+        "title": "Frozen Apple Hockey Game",
+        "start": "2026-11-28T17:00:00.000Z",
+        "end": "2026-11-28T20:00:00.000Z",
+        "allDay": false,
+        "description": "Get discounted student tickets for the 2026 Frozen Apple Hockey Game at Madison Square Garden! Cornell Big Red vs. Maine Black Bears is taking place on Saturday, November 28 at 12pm! \n\nTo reserve discount tickets in the Cornell Tech section of seats:\n- Use the Register link on this page\n- Access using your netID email\n- To select tickets, don't use the seating chart. Instead select \"Other Categories\" - \"Cornell Tech - Section 227\"\n\nReserve with this link to sit in a designated Cornell Tech seating area at discounted rates. Be sure to make the reservation with your Cornell NetID.\n\n*Advertised on behalf of Cornell Athletics Ticketing. Cornell Tech Student Affairs does not have ownership over this event.\n---\nEvent Details: https://cornelltech.campusgroups.com/rsvp?id=2133001",
+        "location": "See event page for location",
+        "url": "https://cornelltech.campusgroups.com/rsvp?id=2133001",
+        "audienceTags": [],
+        "departmentAcronyms": [
+          "CTSAA"
+        ]
       }
     },
     "calendar-archive-v1:student-affairs:student-affairs%3Aa0bff610fd27983c3118186c9190ae031052026_2%3A08%3A46_PM%40campusgroups.com": {

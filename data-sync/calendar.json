@@ -314,33 +314,21 @@
           "description": "Cornell University Registrar academic calendar. Enrollment opening windows are filtered to Graduate/Professional/Cornell Tech. Course-session and program-specific dates may differ; exam periods are not individual course exam appointments.",
           "location": "",
           "url": "https://registrar.cornell.edu/calendars-exams/academic-calendar"
-        },
-        {
-          "id": "academic:2026–2027:Thanksgiving Break/No classes",
-          "source": "academic",
-          "category": "Academic dates",
-          "title": "Thanksgiving Break/No classes",
-          "start": "2026-11-25",
-          "end": "2026-11-30",
-          "allDay": true,
-          "description": "Cornell University Registrar academic calendar. Enrollment opening windows are filtered to Graduate/Professional/Cornell Tech. Course-session and program-specific dates may differ; exam periods are not individual course exam appointments.",
-          "location": "",
-          "url": "https://registrar.cornell.edu/calendars-exams/academic-calendar"
         }
       ],
       "academicYear": "2026–2027",
       "window": {
-        "start": "2026-08-15T07:17:45.861Z",
-        "end": "2027-12-18T07:17:45.861Z"
+        "start": "2026-09-01T08:59:41.888Z",
+        "end": "2028-01-04T08:59:41.888Z"
       },
       "excludedCount": 0,
-      "updatedAt": "2026-11-13T07:17:45.861Z",
+      "updatedAt": "2026-11-30T08:59:41.888Z",
       "coverage": {
         "version": 1,
-        "eventCount": 27,
-        "upcomingCount": 27,
-        "previousUpcomingCount": 27,
-        "comparedThrough": "2027-12-17T07:43:16.799Z",
+        "eventCount": 26,
+        "upcomingCount": 26,
+        "previousUpcomingCount": 26,
+        "comparedThrough": "2027-12-18T07:17:45.861Z",
         "warnings": []
       }
     },
@@ -928,6 +916,22 @@
         "start": "2026-11-10T12:30:00.000Z",
         "end": "2026-11-13T04:59:00.000Z",
         "allDay": false,
+        "description": "Cornell University Registrar academic calendar. Enrollment opening windows are filtered to Graduate/Professional/Cornell Tech. Course-session and program-specific dates may differ; exam periods are not individual course exam appointments.",
+        "location": "",
+        "url": "https://registrar.cornell.edu/calendars-exams/academic-calendar"
+      }
+    },
+    "calendar-archive-v1:academic:academic%3A2026%E2%80%932027%3AThanksgiving%20Break%2FNo%20classes": {
+      "source": "academic",
+      "archivedAt": "2026-11-30T08:59:41.888Z",
+      "event": {
+        "id": "academic:2026–2027:Thanksgiving Break/No classes",
+        "source": "academic",
+        "category": "Academic dates",
+        "title": "Thanksgiving Break/No classes",
+        "start": "2026-11-25",
+        "end": "2026-11-30",
+        "allDay": true,
         "description": "Cornell University Registrar academic calendar. Enrollment opening windows are filtered to Graduate/Professional/Cornell Tech. Course-session and program-specific dates may differ; exam periods are not individual course exam appointments.",
         "location": "",
         "url": "https://registrar.cornell.edu/calendars-exams/academic-calendar"

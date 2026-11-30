@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-29T07:57:27.642Z",
+  "generatedAt": "2026-11-30T08:59:41.888Z",
   "window": {
     "start": "2026-07-17T16:00:00.000Z",
-    "end": "2028-01-03T07:57:27.642Z"
+    "end": "2028-01-04T08:59:41.888Z"
   },
   "timeZone": "America/New_York",
   "sources": [
@@ -12,17 +12,17 @@
       "url": "https://cornelltech.campusgroups.com/ical/cornelltech/ical_club_37005.ics",
       "fetchedCount": 18,
       "window": {
-        "start": "2026-08-31T07:57:27.642Z",
-        "end": "2028-01-03T07:57:27.642Z"
+        "start": "2026-09-01T08:59:41.888Z",
+        "end": "2028-01-04T08:59:41.888Z"
       },
       "excludedCount": 0,
-      "updatedAt": "2026-11-29T07:57:27.642Z",
+      "updatedAt": "2026-11-30T08:59:41.888Z",
       "coverage": {
         "version": 1,
         "eventCount": 0,
         "upcomingCount": 0,
         "previousUpcomingCount": 0,
-        "comparedThrough": "2027-12-29T10:25:25.342Z",
+        "comparedThrough": "2028-01-03T07:57:27.642Z",
         "warnings": []
       },
       "state": "current",
@@ -34,11 +34,11 @@
       "url": "https://cornelltech.campusgroups.com/ical/cornelltech/ical_club_73165.ics",
       "fetchedCount": 8,
       "window": {
-        "start": "2026-08-31T07:57:27.642Z",
-        "end": "2028-01-03T07:57:27.642Z"
+        "start": "2026-09-01T08:59:41.888Z",
+        "end": "2028-01-04T08:59:41.888Z"
       },
       "excludedCount": 0,
-      "updatedAt": "2026-11-29T07:57:27.642Z",
+      "updatedAt": "2026-11-30T08:59:41.888Z",
       "coverage": {
         "version": 1,
         "eventCount": 1,
@@ -56,11 +56,11 @@
       "url": "https://cornelltech.campusgroups.com/ical/cornelltech/ical_club_20032.ics",
       "fetchedCount": 0,
       "window": {
-        "start": "2026-08-31T07:57:27.642Z",
-        "end": "2028-01-03T07:57:27.642Z"
+        "start": "2026-09-01T08:59:41.888Z",
+        "end": "2028-01-04T08:59:41.888Z"
       },
       "excludedCount": 0,
-      "updatedAt": "2026-11-29T07:57:27.642Z",
+      "updatedAt": "2026-11-30T08:59:41.888Z",
       "coverage": {
         "version": 1,
         "eventCount": 0,
@@ -89,10 +89,10 @@
         "issues": []
       },
       "window": {
-        "start": "2026-08-31T07:57:27.642Z",
-        "end": "2028-01-03T07:57:27.642Z"
+        "start": "2026-09-01T08:59:41.888Z",
+        "end": "2028-01-04T08:59:41.888Z"
       },
-      "updatedAt": "2026-11-29T07:57:27.642Z",
+      "updatedAt": "2026-11-30T08:59:41.888Z",
       "coverage": {
         "version": 1,
         "eventCount": 3,
@@ -109,17 +109,17 @@
       "name": "Club events",
       "url": "",
       "window": {
-        "start": "2026-08-31T07:57:27.642Z",
-        "end": "2028-01-03T07:57:27.642Z"
+        "start": "2026-09-01T08:59:41.888Z",
+        "end": "2028-01-04T08:59:41.888Z"
       },
       "excludedCount": 0,
-      "updatedAt": "2026-11-29T07:57:27.642Z",
+      "updatedAt": "2026-11-30T08:59:41.888Z",
       "coverage": {
         "version": 1,
         "eventCount": 4,
         "upcomingCount": 4,
         "previousUpcomingCount": 4,
-        "comparedThrough": "2027-12-30T17:00:28.279Z",
+        "comparedThrough": "2028-01-03T07:57:27.642Z",
         "warnings": []
       },
       "state": "current",
@@ -130,11 +130,11 @@
       "name": "Community events",
       "url": "",
       "window": {
-        "start": "2026-08-31T07:57:27.642Z",
-        "end": "2028-01-03T07:57:27.642Z"
+        "start": "2026-09-01T08:59:41.888Z",
+        "end": "2028-01-04T08:59:41.888Z"
       },
       "excludedCount": 0,
-      "updatedAt": "2026-11-29T07:57:27.642Z",
+      "updatedAt": "2026-11-30T08:59:41.888Z",
       "coverage": {
         "version": 1,
         "eventCount": 0,
@@ -151,11 +151,11 @@
       "name": "CTSG events",
       "url": "",
       "window": {
-        "start": "2026-08-31T07:57:27.642Z",
-        "end": "2028-01-03T07:57:27.642Z"
+        "start": "2026-09-01T08:59:41.888Z",
+        "end": "2028-01-04T08:59:41.888Z"
       },
       "excludedCount": 0,
-      "updatedAt": "2026-11-29T07:57:27.642Z",
+      "updatedAt": "2026-11-30T08:59:41.888Z",
       "coverage": {
         "version": 1,
         "eventCount": 0,
@@ -173,32 +173,32 @@
       "url": "https://registrar.cornell.edu/calendars-exams/academic-calendar",
       "academicYear": "2026–2027",
       "window": {
-        "start": "2026-08-31T07:57:27.642Z",
-        "end": "2028-01-03T07:57:27.642Z"
+        "start": "2026-09-01T08:59:41.888Z",
+        "end": "2028-01-04T08:59:41.888Z"
       },
       "excludedCount": 0,
-      "updatedAt": "2026-11-29T07:57:27.642Z",
+      "updatedAt": "2026-11-30T08:59:41.888Z",
       "coverage": {
         "version": 1,
-        "eventCount": 27,
-        "upcomingCount": 27,
-        "previousUpcomingCount": 27,
+        "eventCount": 26,
+        "upcomingCount": 26,
+        "previousUpcomingCount": 26,
         "comparedThrough": "2027-12-18T07:17:45.861Z",
         "warnings": []
       },
       "state": "current",
-      "archivedCount": 15
+      "archivedCount": 16
     },
     {
       "id": "tech-academic",
       "name": "Cornell Tech academic dates",
       "url": "https://studentaffairs.tech.cornell.edu/academics/academic-calendar/",
       "window": {
-        "start": "2026-08-31T07:57:27.642Z",
-        "end": "2028-01-03T07:57:27.642Z"
+        "start": "2026-09-01T08:59:41.888Z",
+        "end": "2028-01-04T08:59:41.888Z"
       },
       "excludedCount": 0,
-      "updatedAt": "2026-11-29T07:57:27.642Z",
+      "updatedAt": "2026-11-30T08:59:41.888Z",
       "coverage": {
         "version": 1,
         "eventCount": 1,
@@ -217,16 +217,16 @@
       "fetchedCount": 19,
       "excludedCount": 0,
       "window": {
-        "start": "2026-08-31T07:57:27.642Z",
-        "end": "2028-01-03T07:57:27.642Z"
+        "start": "2026-09-01T08:59:41.888Z",
+        "end": "2028-01-04T08:59:41.888Z"
       },
-      "updatedAt": "2026-11-29T07:57:27.642Z",
+      "updatedAt": "2026-11-30T08:59:41.888Z",
       "coverage": {
         "version": 1,
         "eventCount": 1,
         "upcomingCount": 1,
         "previousUpcomingCount": 1,
-        "comparedThrough": "2027-12-31T08:53:46.054Z",
+        "comparedThrough": "2028-01-03T07:57:27.642Z",
         "warnings": []
       },
       "state": "current",
@@ -239,10 +239,10 @@
       "fetchedCount": 24,
       "excludedCount": 0,
       "window": {
-        "start": "2026-08-31T07:57:27.642Z",
-        "end": "2028-01-03T07:57:27.642Z"
+        "start": "2026-09-01T08:59:41.888Z",
+        "end": "2028-01-04T08:59:41.888Z"
       },
-      "updatedAt": "2026-11-29T07:57:27.642Z",
+      "updatedAt": "2026-11-30T08:59:41.888Z",
       "coverage": {
         "version": 1,
         "eventCount": 1,

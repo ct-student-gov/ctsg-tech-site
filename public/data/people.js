@@ -417,6 +417,28 @@ export const peopleData = {
           ],
           "portrait": "./images/members/notion/2026/3e50b1bd6791803aaf86e0df3a5a6716-03160d69bdefe797.webp",
           "profileId": "3e50b1bd6791803aaf86e0df3a5a6716"
+        },
+        {
+          "firstName": "Hongzip",
+          "lastName": "Kim",
+          "program": "Data Science & Decision Analytics",
+          "graduationYear": 2027,
+          "role": "M.Eng. DSDA Representative",
+          "section": "representatives",
+          "email": "hk2228@cornell.edu",
+          "links": [
+            {
+              "href": "https://www.linkedin.com/in/hongzipkim/",
+              "icon": "./images/members/favicons/68c1e55b7e754991-d2ef8f7f4a1fcb36.webp"
+            }
+          ],
+          "biography": [
+            "Hongzip is pursuing an M.Eng. in Data Science & Decision Analytics at Cornell Tech. He earned an Honours Bachelor of Science in Computer Science from the University of Toronto, worked in insurance analytics and product at CIBC, and has conducted research in natural language processing and computer science education.",
+            "As DSDA representative, Hongzip hopes to build a tight-knit community where students feel heard and have more chances to get to know people across programs. Outside of class, you can usually find him making a detour to K-Town for boba or off on a side quest (you’ll never know his next move).",
+            "Fun fact: Hongzip figure skates competitively and plays piano and violin. This past summer, he toured with an orchestra and performed in Vienna and Prague!"
+          ],
+          "portrait": "./images/members/notion/2026/4280b1bd679180cfa285e97f1988b6cd-8397b69ec982d3c3.webp",
+          "profileId": "4280b1bd679180cfa285e97f1988b6cd"
         }
       ]
     },

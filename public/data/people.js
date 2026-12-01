@@ -421,7 +421,7 @@ export const peopleData = {
         {
           "firstName": "Hongzip",
           "lastName": "Kim",
-          "program": "Data Science & Decision Analytics",
+          "program": "Master of Engineering in Data Science & Decision Analytics",
           "graduationYear": 2027,
           "role": "M.Eng. DSDA Representative",
           "section": "representatives",

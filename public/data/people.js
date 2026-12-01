@@ -437,7 +437,7 @@ export const peopleData = {
             "As DSDA representative, Hongzip hopes to build a tight-knit community where students feel heard and have more chances to get to know people across programs. Outside of class, you can usually find him making a detour to K-Town for boba or off on a side quest (you’ll never know his next move).",
             "Fun fact: Hongzip figure skates competitively and plays piano and violin. This past summer, he toured with an orchestra and performed in Vienna and Prague!"
           ],
-          "portrait": "./images/members/notion/2026/4280b1bd679180cfa285e97f1988b6cd-8397b69ec982d3c3.webp",
+          "portrait": "./images/members/notion/2026/4280b1bd679180cfa285e97f1988b6cd-a6ccf792eb12a282.webp",
           "profileId": "4280b1bd679180cfa285e97f1988b6cd"
         }
       ]

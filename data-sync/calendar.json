@@ -353,19 +353,17 @@
     "career-management-students": {
       "events": [
         {
-          "id": "career-management:437ff3d4116d1ba83f06174ed0a46cce9182026_3:51:00_PM@campusgroups.com",
+          "id": "career-management:f132bb67973f644ddc4297a7bb981d1a1222026_11:36:45_AM@campusgroups.com",
           "source": "career-management",
           "category": "School events",
-          "title": "Interstride-Monthly Training: How to Navigate Interstride to Maximize Your Job & Internship Search",
-          "start": "2026-12-02T18:00:00.000Z",
-          "end": "2026-12-02T19:00:00.000Z",
+          "title": "Fireside Chat featuring Eric Kutcher, Senior Partner, and Chair, North America McKinsey & Company",
+          "start": "2027-01-27T18:00:00.000Z",
+          "end": "2027-01-27T19:00:00.000Z",
           "allDay": false,
           "description": "See the official event page for details, eligibility, and registration. Cornell sign-in may be required.",
           "location": "See event page for location",
-          "url": "https://cornelltech.campusgroups.com/rsvp?id=2133039",
-          "audienceTags": [
-            "All Master's Students"
-          ],
+          "url": "https://cornelltech.campusgroups.com/rsvp?id=2133172",
+          "audienceTags": [],
           "departmentAcronyms": [
             "CTCAREERS"
           ],
@@ -375,34 +373,21 @@
       "fetchedCount": 24,
       "excludedCount": 0,
       "window": {
-        "start": "2026-08-22T07:45:20.875Z",
-        "end": "2027-12-25T07:45:20.875Z"
+        "start": "2026-09-03T22:02:22.234Z",
+        "end": "2028-01-06T22:02:22.234Z"
       },
-      "updatedAt": "2026-11-20T07:45:20.875Z",
+      "updatedAt": "2026-12-02T22:02:22.234Z",
       "coverage": {
         "version": 1,
         "eventCount": 1,
         "upcomingCount": 1,
-        "previousUpcomingCount": 1,
-        "comparedThrough": "2027-12-23T07:56:23.064Z",
+        "previousUpcomingCount": 0,
+        "comparedThrough": "2027-12-25T07:45:20.875Z",
         "warnings": []
       }
     },
     "clubs": {
       "events": [
-        {
-          "id": "notion:4190b1bd-6791-81a7-a012-f8283782360d",
-          "source": "clubs",
-          "category": "Club events",
-          "title": "Vibe coding hours",
-          "start": "2026-12-01T23:30:00.000Z",
-          "end": "2026-12-02T02:30:00.000Z",
-          "allDay": false,
-          "description": "Vibe coding hours for our club members last one in our season. We want to come together and build new products!",
-          "location": "Cornell Tech",
-          "organizer": "",
-          "url": ""
-        },
         {
           "id": "notion:41d0b1bd-6791-8171-9f78-eaa8b852e735",
           "source": "clubs",
@@ -431,17 +416,17 @@
         }
       ],
       "window": {
-        "start": "2026-09-02T03:31:13.387Z",
-        "end": "2028-01-05T03:31:13.387Z"
+        "start": "2026-09-03T22:02:22.234Z",
+        "end": "2028-01-06T22:02:22.234Z"
       },
       "excludedCount": 0,
-      "updatedAt": "2026-12-01T03:31:13.387Z",
+      "updatedAt": "2026-12-02T22:02:22.234Z",
       "coverage": {
         "version": 1,
-        "eventCount": 3,
-        "upcomingCount": 3,
-        "previousUpcomingCount": 3,
-        "comparedThrough": "2028-01-03T07:57:27.642Z",
+        "eventCount": 2,
+        "upcomingCount": 2,
+        "previousUpcomingCount": 2,
+        "comparedThrough": "2028-01-05T03:31:13.387Z",
         "warnings": []
       }
     },
@@ -623,29 +608,29 @@
           "audienceTags": []
         }
       ],
-      "fetchedCount": 20,
-      "excludedCount": 17,
+      "fetchedCount": 17,
+      "excludedCount": 14,
       "failedCount": 0,
       "warnings": [],
       "diagnostics": {
-        "fetchedCount": 20,
-        "excludedCount": 17,
+        "fetchedCount": 17,
+        "excludedCount": 14,
         "importedCount": 3,
         "pagesFetched": 1,
         "failedCount": 0,
         "issues": []
       },
       "window": {
-        "start": "2026-09-02T16:38:38.537Z",
-        "end": "2028-01-05T16:38:38.537Z"
+        "start": "2026-09-03T22:02:22.234Z",
+        "end": "2028-01-06T22:02:22.234Z"
       },
-      "updatedAt": "2026-12-01T16:38:38.537Z",
+      "updatedAt": "2026-12-02T22:02:22.234Z",
       "coverage": {
         "version": 1,
         "eventCount": 3,
         "upcomingCount": 3,
         "previousUpcomingCount": 3,
-        "comparedThrough": "2028-01-01T09:05:08.542Z",
+        "comparedThrough": "2028-01-05T16:38:38.537Z",
         "warnings": []
       }
     }
@@ -1036,6 +1021,29 @@
         "description": "See the official event page for details, eligibility, and registration. Cornell sign-in may be required.",
         "location": "See event page for location",
         "url": "https://cornelltech.campusgroups.com/rsvp?id=2133035",
+        "audienceTags": [
+          "All Master's Students"
+        ],
+        "departmentAcronyms": [
+          "CTCAREERS"
+        ],
+        "detailsRedacted": true
+      }
+    },
+    "calendar-archive-v1:career-management-students:career-management%3A437ff3d4116d1ba83f06174ed0a46cce9182026_3%3A51%3A00_PM%40campusgroups.com": {
+      "source": "career-management-students",
+      "archivedAt": "2026-12-02T22:02:22.234Z",
+      "event": {
+        "id": "career-management:437ff3d4116d1ba83f06174ed0a46cce9182026_3:51:00_PM@campusgroups.com",
+        "source": "career-management",
+        "category": "School events",
+        "title": "Interstride-Monthly Training: How to Navigate Interstride to Maximize Your Job & Internship Search",
+        "start": "2026-12-02T18:00:00.000Z",
+        "end": "2026-12-02T19:00:00.000Z",
+        "allDay": false,
+        "description": "See the official event page for details, eligibility, and registration. Cornell sign-in may be required.",
+        "location": "See event page for location",
+        "url": "https://cornelltech.campusgroups.com/rsvp?id=2133039",
         "audienceTags": [
           "All Master's Students"
         ],
@@ -2156,6 +2164,23 @@
         "allDay": false,
         "description": "We run weekly pickup football games for Cornell Tech students with 16 to 30 players each week. We split into four teams on two half fields, so four goalkeepers play at once without gloves, which leads to hand and finger injuries. The cold packs are for first aid since we have had knocks on feet with nothing cold on hand. The bib washing covers cleaning our pinnies after each game for the rest of the semester. All items stay with the club and are reused every week.",
         "location": "McManus Field, Roosevelt Island",
+        "organizer": "",
+        "url": ""
+      }
+    },
+    "calendar-archive-v1:clubs:notion%3A4190b1bd-6791-81a7-a012-f8283782360d": {
+      "source": "clubs",
+      "archivedAt": "2026-12-02T22:02:22.234Z",
+      "event": {
+        "id": "notion:4190b1bd-6791-81a7-a012-f8283782360d",
+        "source": "clubs",
+        "category": "Club events",
+        "title": "Vibe coding hours",
+        "start": "2026-12-01T23:30:00.000Z",
+        "end": "2026-12-02T02:30:00.000Z",
+        "allDay": false,
+        "description": "Vibe coding hours for our club members last one in our season. We want to come together and build new products!",
+        "location": "Cornell Tech",
         "organizer": "",
         "url": ""
       }

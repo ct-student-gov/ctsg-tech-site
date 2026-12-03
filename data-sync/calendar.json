@@ -400,33 +400,20 @@
           "location": "The House at Cornell Tech (Lounge / Common Space)",
           "organizer": "",
           "url": ""
-        },
-        {
-          "id": "notion:4230b1bd-6791-816b-844c-f0a24d92d2c4",
-          "source": "clubs",
-          "category": "Club events",
-          "title": "Project Making Workshop with GradBuddy",
-          "start": "2026-12-02T21:00:00.000Z",
-          "end": "2026-12-02T23:00:00.000Z",
-          "allDay": false,
-          "description": "A hands-on 90-minute workshop where students pick and start one portfolio project chosen for the job they actually want. Using GradBuddy, a tool built by a Cornell Tech student that maps live job postings to the skills each role asks for, attendees compare their résumé against their target role, get projects matched to the gap, pick one they can finish in two weeks, scope it with AI, and build the first deliverable in the room. Everyone leaves with a started project live on the portfolio site they built in our October workshop. Open to all Cornell Tech students, no coding required.",
-          "location": "TBD ",
-          "organizer": "",
-          "url": ""
         }
       ],
       "window": {
-        "start": "2026-09-03T22:02:22.234Z",
-        "end": "2028-01-06T22:02:22.234Z"
+        "start": "2026-09-04T20:49:42.330Z",
+        "end": "2028-01-07T20:49:42.330Z"
       },
       "excludedCount": 0,
-      "updatedAt": "2026-12-02T22:02:22.234Z",
+      "updatedAt": "2026-12-03T20:49:42.330Z",
       "coverage": {
         "version": 1,
-        "eventCount": 2,
-        "upcomingCount": 2,
-        "previousUpcomingCount": 2,
-        "comparedThrough": "2028-01-05T03:31:13.387Z",
+        "eventCount": 1,
+        "upcomingCount": 1,
+        "previousUpcomingCount": 1,
+        "comparedThrough": "2028-01-06T22:02:22.234Z",
         "warnings": []
       }
     },
@@ -2270,6 +2257,23 @@
         "url": ""
       }
     },
+    "calendar-archive-v1:clubs:notion%3A4230b1bd-6791-816b-844c-f0a24d92d2c4": {
+      "source": "clubs",
+      "archivedAt": "2026-12-03T20:49:42.330Z",
+      "event": {
+        "id": "notion:4230b1bd-6791-816b-844c-f0a24d92d2c4",
+        "source": "clubs",
+        "category": "Club events",
+        "title": "Project Making Workshop with GradBuddy",
+        "start": "2026-12-02T21:00:00.000Z",
+        "end": "2026-12-02T23:00:00.000Z",
+        "allDay": false,
+        "description": "A hands-on 90-minute workshop where students pick and start one portfolio project chosen for the job they actually want. Using GradBuddy, a tool built by a Cornell Tech student that maps live job postings to the skills each role asks for, attendees compare their résumé against their target role, get projects matched to the gap, pick one they can finish in two weeks, scope it with AI, and build the first deliverable in the room. Everyone leaves with a started project live on the portfolio site they built in our October workshop. Open to all Cornell Tech students, no coding required.",
+        "location": "TBD ",
+        "organizer": "",
+        "url": ""
+      }
+    },
     "calendar-archive-v1:ctsg:notion%3A3f40b1bd-6791-804d-bfba-d80ecab5361f": {
       "source": "ctsg",
       "archivedAt": "2026-11-05T18:48:24.433Z",
@@ -3523,6 +3527,23 @@
         "url": "https://studentaffairs.tech.cornell.edu/academics/academic-calendar/"
       }
     },
+    "calendar-archive-v1:tech-events:tech-events%3Abreakthroughs-in-cardiovascular-medicine-a-chat-with-barry-s-coller-md": {
+      "source": "tech-events",
+      "archivedAt": "2026-12-03T20:49:42.330Z",
+      "event": {
+        "id": "tech-events:breakthroughs-in-cardiovascular-medicine-a-chat-with-barry-s-coller-md",
+        "source": "tech-events",
+        "category": "Cornell Tech events",
+        "title": "Breakthroughs in Cardiovascular Medicine: A Chat with Barry S. Coller, MD",
+        "start": "2026-12-03T19:00:00.000Z",
+        "end": "2026-12-03T20:30:00.000Z",
+        "allDay": false,
+        "description": "What does it take to transform a scientific discovery into a lifesaving therapeutic? Join us on Thursday, December 3, from 2:00–3:30 p.m. ET, for a special fireside chat with Barry S. Coller, MD, a pioneer in cardiovascular medicine whose groundbreaking research in antiplatelet therapies has helped shape clinical practice and contributed to the formation of several biotechnology companies, including Accumetrics and CeleCor. Dr. Coller will share insights from his remarkable journey spanning scientific discovery, drug development, and entrepreneurship, including the challenges and opportunities of translating academic innovations into therapies that benefit patients. The conversation will be moderated by Daniel Bloomfield, MD, Partner at Ascenta Capital, former Merck SVP Clinical Development, and biotech CEO and CMO.",
+        "location": "",
+        "url": "https://tech.cornell.edu/events/breakthroughs-in-cardiovascular-medicine-a-chat-with-barry-s-coller-md/",
+        "audienceTags": []
+      }
+    },
     "calendar-archive-v1:tech-events:tech-events%3Afda-healthcare-regulatory-considerations-for-startups": {
       "source": "tech-events",
       "archivedAt": "2026-11-10T22:38:13.322Z",
@@ -3565,6 +3586,23 @@
           "Public",
           "Roosevelt Island Community"
         ]
+      }
+    },
+    "calendar-archive-v1:tech-events:tech-events%3Aisland-editions-aap-billie-tsien-cynthia-davidson": {
+      "source": "tech-events",
+      "archivedAt": "2026-12-03T20:49:42.330Z",
+      "event": {
+        "id": "tech-events:island-editions-aap-billie-tsien-cynthia-davidson",
+        "source": "tech-events",
+        "category": "Cornell Tech events",
+        "title": "Island Editions AAP: Billie Tsien + Cynthia Davidson",
+        "start": "2026-12-02",
+        "end": "2026-12-03",
+        "allDay": true,
+        "description": "Island Editions is an extraordinary conversation series that invites leading architects to offer candid reflections on their work, the evolution of their careers, and the broader professional and cultural landscapes that shape their thought and practice. Hosted by Cornell AAP faculty members Peter Eisenman (B.Arch ’55) and Cynthia Davidson, the Fall 2026 season features noted architects Preston Scott Cohen (Oct. 26) and Billie Tsien (Dec. 2). Island Editions was launched in Fall 2025 to mark the NYC program’s move to its new permanent home on the 4th floor of the Tata Innovation Center. Previous guests included Bernard Tschumi, Steven Holl, Nader Tehrani, Elizabeth Diller, Toshiko Mori, and J. Meejin Yoon. The series is open to the public. Registration is required.",
+        "location": "Gensler Family AAP NYC Center Tata Innovation Center, 4th Floor; Cornell Tech",
+        "url": "https://tech.cornell.edu/events/island-editions-aap-billie-tsien-cynthia-davidson/",
+        "audienceTags": []
       }
     },
     "calendar-archive-v1:tech-events:tech-events%3Arevolutionizing-healthcare-with-ai-powered-devices": {
@@ -3628,7 +3666,7 @@
   },
   "notion": {
     "clubs": {
-      "cursor": "2026-12-01T03:30:00.000Z",
+      "cursor": "2026-12-03T20:32:00.000Z",
       "versions": {
         "3fc0b1bd-6791-8141-9d78-ddbf1d3d0607": "2026-10-19T20:23:00.000Z",
         "3ff0b1bd-6791-8154-ab92-e0fe7493abb1": "2026-10-20T20:06:00.000Z",

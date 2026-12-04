@@ -387,33 +387,19 @@
       }
     },
     "clubs": {
-      "events": [
-        {
-          "id": "notion:41d0b1bd-6791-8171-9f78-eaa8b852e735",
-          "source": "clubs",
-          "category": "Club events",
-          "title": "Cornell Tech Pride End-of-Semester Social & Spring Programming Kickoff",
-          "start": "2026-12-03T23:00:00.000Z",
-          "end": "2026-12-04T00:30:00.000Z",
-          "allDay": false,
-          "description": "End-of-semester general body social and kickoff gathering for Cornell Tech Pride (CTP). All Cornell Tech students and allies are welcome to connect across degree programs, meet our 2026–27 executive board and faculty advisor Prof. Michael Samuelian, enjoy light refreshments and games at The House, and vote on our Spring 2027 LGBTQIA+ tech/law networking and social programming calendar.",
-          "location": "The House at Cornell Tech (Lounge / Common Space)",
-          "organizer": "",
-          "url": ""
-        }
-      ],
+      "events": [],
       "window": {
-        "start": "2026-09-04T20:49:42.330Z",
-        "end": "2028-01-07T20:49:42.330Z"
+        "start": "2026-09-05T01:29:09.642Z",
+        "end": "2028-01-08T01:29:09.642Z"
       },
       "excludedCount": 0,
-      "updatedAt": "2026-12-03T20:49:42.330Z",
+      "updatedAt": "2026-12-04T01:29:09.642Z",
       "coverage": {
         "version": 1,
-        "eventCount": 1,
-        "upcomingCount": 1,
-        "previousUpcomingCount": 1,
-        "comparedThrough": "2028-01-06T22:02:22.234Z",
+        "eventCount": 0,
+        "upcomingCount": 0,
+        "previousUpcomingCount": 0,
+        "comparedThrough": "2028-01-07T20:49:42.330Z",
         "warnings": []
       }
     },
@@ -567,57 +553,31 @@
           "location": "Weill Cornell Medicine Uris Auditorium, 1300 York Ave, New York, NY 10065",
           "url": "https://tech.cornell.edu/events/accelerating-bioventure-innovation-final-pitch-event/",
           "audienceTags": []
-        },
-        {
-          "id": "tech-events:breakthroughs-in-cardiovascular-medicine-a-chat-with-barry-s-coller-md",
-          "source": "tech-events",
-          "category": "Cornell Tech events",
-          "title": "Breakthroughs in Cardiovascular Medicine: A Chat with Barry S. Coller, MD",
-          "start": "2026-12-03T19:00:00.000Z",
-          "end": "2026-12-03T20:30:00.000Z",
-          "allDay": false,
-          "description": "What does it take to transform a scientific discovery into a lifesaving therapeutic? Join us on Thursday, December 3, from 2:00–3:30 p.m. ET, for a special fireside chat with Barry S. Coller, MD, a pioneer in cardiovascular medicine whose groundbreaking research in antiplatelet therapies has helped shape clinical practice and contributed to the formation of several biotechnology companies, including Accumetrics and CeleCor. Dr. Coller will share insights from his remarkable journey spanning scientific discovery, drug development, and entrepreneurship, including the challenges and opportunities of translating academic innovations into therapies that benefit patients. The conversation will be moderated by Daniel Bloomfield, MD, Partner at Ascenta Capital, former Merck SVP Clinical Development, and biotech CEO and CMO.",
-          "location": "",
-          "url": "https://tech.cornell.edu/events/breakthroughs-in-cardiovascular-medicine-a-chat-with-barry-s-coller-md/",
-          "audienceTags": []
-        },
-        {
-          "id": "tech-events:island-editions-aap-billie-tsien-cynthia-davidson",
-          "source": "tech-events",
-          "category": "Cornell Tech events",
-          "title": "Island Editions AAP: Billie Tsien + Cynthia Davidson",
-          "start": "2026-12-02",
-          "end": "2026-12-03",
-          "allDay": true,
-          "description": "Island Editions is an extraordinary conversation series that invites leading architects to offer candid reflections on their work, the evolution of their careers, and the broader professional and cultural landscapes that shape their thought and practice. Hosted by Cornell AAP faculty members Peter Eisenman (B.Arch ’55) and Cynthia Davidson, the Fall 2026 season features noted architects Preston Scott Cohen (Oct. 26) and Billie Tsien (Dec. 2). Island Editions was launched in Fall 2025 to mark the NYC program’s move to its new permanent home on the 4th floor of the Tata Innovation Center. Previous guests included Bernard Tschumi, Steven Holl, Nader Tehrani, Elizabeth Diller, Toshiko Mori, and J. Meejin Yoon. The series is open to the public. Registration is required.",
-          "location": "Gensler Family AAP NYC Center Tata Innovation Center, 4th Floor; Cornell Tech",
-          "url": "https://tech.cornell.edu/events/island-editions-aap-billie-tsien-cynthia-davidson/",
-          "audienceTags": []
         }
       ],
-      "fetchedCount": 17,
-      "excludedCount": 14,
+      "fetchedCount": 13,
+      "excludedCount": 12,
       "failedCount": 0,
       "warnings": [],
       "diagnostics": {
-        "fetchedCount": 17,
-        "excludedCount": 14,
-        "importedCount": 3,
+        "fetchedCount": 13,
+        "excludedCount": 12,
+        "importedCount": 1,
         "pagesFetched": 1,
         "failedCount": 0,
         "issues": []
       },
       "window": {
-        "start": "2026-09-03T22:02:22.234Z",
-        "end": "2028-01-06T22:02:22.234Z"
+        "start": "2026-09-05T01:29:09.642Z",
+        "end": "2028-01-08T01:29:09.642Z"
       },
-      "updatedAt": "2026-12-02T22:02:22.234Z",
+      "updatedAt": "2026-12-04T01:29:09.642Z",
       "coverage": {
         "version": 1,
-        "eventCount": 3,
-        "upcomingCount": 3,
-        "previousUpcomingCount": 3,
-        "comparedThrough": "2028-01-05T16:38:38.537Z",
+        "eventCount": 1,
+        "upcomingCount": 1,
+        "previousUpcomingCount": 1,
+        "comparedThrough": "2028-01-06T22:02:22.234Z",
         "warnings": []
       }
     }
@@ -2221,6 +2181,23 @@
         "location": "The House",
         "organizer": "",
         "url": "https://docs.google.com/forms/d/e/1FAIpQLSdpukIh1bEIUCbXAJU2TO_9LmPUZJnvc6jpdX8W5nMd7RROOA/viewform?usp=dialog"
+      }
+    },
+    "calendar-archive-v1:clubs:notion%3A41d0b1bd-6791-8171-9f78-eaa8b852e735": {
+      "source": "clubs",
+      "archivedAt": "2026-12-04T01:29:09.642Z",
+      "event": {
+        "id": "notion:41d0b1bd-6791-8171-9f78-eaa8b852e735",
+        "source": "clubs",
+        "category": "Club events",
+        "title": "Cornell Tech Pride End-of-Semester Social & Spring Programming Kickoff",
+        "start": "2026-12-03T23:00:00.000Z",
+        "end": "2026-12-04T00:30:00.000Z",
+        "allDay": false,
+        "description": "End-of-semester general body social and kickoff gathering for Cornell Tech Pride (CTP). All Cornell Tech students and allies are welcome to connect across degree programs, meet our 2026–27 executive board and faculty advisor Prof. Michael Samuelian, enjoy light refreshments and games at The House, and vote on our Spring 2027 LGBTQIA+ tech/law networking and social programming calendar.",
+        "location": "The House at Cornell Tech (Lounge / Common Space)",
+        "organizer": "",
+        "url": ""
       }
     },
     "calendar-archive-v1:clubs:notion%3A41e0b1bd-6791-8180-855d-c3fb2b21c496": {

@@ -375,19 +375,33 @@
       }
     },
     "clubs": {
-      "events": [],
+      "events": [
+        {
+          "id": "notion:42e0b1bd-6791-8128-b7e8-c6715dc5d981",
+          "source": "clubs",
+          "category": "Club events",
+          "title": "Project Making Workshop with GradBuddy",
+          "start": "2026-12-07T21:00:00.000Z",
+          "end": "2026-12-07T22:30:00.000Z",
+          "allDay": false,
+          "description": "A hands-on workshop where Cornell Tech students use GradBuddy (gradbuddy.dev, built by Wally) to pick one portfolio project matched to their resume and the role they want. Attendees map their target role, choose a project, and start building it in the room so it can go live on their portfolio before winter break. Free, no coding needed; bring a laptop and resume. Light snacks for attendees.",
+          "location": "Bloomberg 081, Cornell Tech",
+          "organizer": "",
+          "url": "https://cornelltech.campusgroups.com/rsvp?id=2133157"
+        }
+      ],
       "window": {
-        "start": "2026-09-05T01:29:09.642Z",
-        "end": "2028-01-08T01:29:09.642Z"
+        "start": "2026-09-08T19:54:41.301Z",
+        "end": "2028-01-11T19:54:41.301Z"
       },
       "excludedCount": 0,
-      "updatedAt": "2026-12-04T01:29:09.642Z",
+      "updatedAt": "2026-12-07T19:54:41.301Z",
       "coverage": {
         "version": 1,
-        "eventCount": 0,
-        "upcomingCount": 0,
+        "eventCount": 1,
+        "upcomingCount": 1,
         "previousUpcomingCount": 0,
-        "comparedThrough": "2028-01-07T20:49:42.330Z",
+        "comparedThrough": "2028-01-08T01:29:09.642Z",
         "warnings": []
       }
     },
@@ -3650,7 +3664,7 @@
   },
   "notion": {
     "clubs": {
-      "cursor": "2026-12-06T20:47:00.000Z",
+      "cursor": "2026-12-07T19:53:00.000Z",
       "versions": {
         "3fc0b1bd-6791-8141-9d78-ddbf1d3d0607": "2026-10-19T20:23:00.000Z",
         "3ff0b1bd-6791-8154-ab92-e0fe7493abb1": "2026-10-20T20:06:00.000Z",
@@ -3681,7 +3695,8 @@
         "41f0b1bd-6791-81ad-a1b3-ee3b6832d6d7": "2026-11-24T01:03:00.000Z",
         "41e0b1bd-6791-8180-855d-c3fb2b21c496": "2026-11-24T01:04:00.000Z",
         "41d0b1bd-6791-8171-9f78-eaa8b852e735": "2026-11-24T01:04:00.000Z",
-        "4230b1bd-6791-816b-844c-f0a24d92d2c4": "2026-11-25T17:00:00.000Z"
+        "4230b1bd-6791-816b-844c-f0a24d92d2c4": "2026-11-25T17:00:00.000Z",
+        "42e0b1bd-6791-8128-b7e8-c6715dc5d981": "2026-12-07T19:53:00.000Z"
       }
     },
     "community": {

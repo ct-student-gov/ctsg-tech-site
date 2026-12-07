@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-05T08:26:24.862Z",
+  "generatedAt": "2026-12-07T19:54:41.301Z",
   "window": {
     "start": "2026-07-17T16:00:00.000Z",
-    "end": "2028-01-09T08:26:24.862Z"
+    "end": "2028-01-11T19:54:41.301Z"
   },
   "timeZone": "America/New_York",
   "sources": [
@@ -12,17 +12,17 @@
       "url": "https://cornelltech.campusgroups.com/ical/cornelltech/ical_club_37005.ics",
       "fetchedCount": 18,
       "window": {
-        "start": "2026-09-06T08:26:24.862Z",
-        "end": "2028-01-09T08:26:24.862Z"
+        "start": "2026-08-31T07:57:27.642Z",
+        "end": "2028-01-03T07:57:27.642Z"
       },
       "excludedCount": 0,
-      "updatedAt": "2026-12-05T08:26:24.862Z",
+      "updatedAt": "2026-12-07T19:54:41.301Z",
       "coverage": {
         "version": 1,
         "eventCount": 0,
         "upcomingCount": 0,
         "previousUpcomingCount": 0,
-        "comparedThrough": "2028-01-03T07:57:27.642Z",
+        "comparedThrough": "2027-12-29T10:25:25.342Z",
         "warnings": []
       },
       "state": "current",
@@ -34,17 +34,17 @@
       "url": "https://cornelltech.campusgroups.com/ical/cornelltech/ical_club_73165.ics",
       "fetchedCount": 8,
       "window": {
-        "start": "2026-09-06T08:26:24.862Z",
-        "end": "2028-01-09T08:26:24.862Z"
+        "start": "2026-09-02T16:38:38.537Z",
+        "end": "2028-01-05T16:38:38.537Z"
       },
       "excludedCount": 0,
-      "updatedAt": "2026-12-05T08:26:24.862Z",
+      "updatedAt": "2026-12-07T19:54:41.301Z",
       "coverage": {
         "version": 1,
         "eventCount": 0,
         "upcomingCount": 0,
         "previousUpcomingCount": 0,
-        "comparedThrough": "2028-01-05T16:38:38.537Z",
+        "comparedThrough": "2027-12-22T08:29:14.799Z",
         "warnings": []
       },
       "state": "current",
@@ -56,17 +56,17 @@
       "url": "https://cornelltech.campusgroups.com/ical/cornelltech/ical_club_20032.ics",
       "fetchedCount": 0,
       "window": {
-        "start": "2026-09-06T08:26:24.862Z",
-        "end": "2028-01-09T08:26:24.862Z"
+        "start": "2026-07-02T21:26:04.604Z",
+        "end": "2027-11-04T21:26:04.604Z"
       },
       "excludedCount": 0,
-      "updatedAt": "2026-12-05T08:26:24.862Z",
+      "updatedAt": "2026-12-07T19:54:41.301Z",
       "coverage": {
         "version": 1,
         "eventCount": 0,
         "upcomingCount": 0,
-        "previousUpcomingCount": 0,
-        "comparedThrough": "2027-11-04T21:26:04.604Z",
+        "previousUpcomingCount": null,
+        "comparedThrough": null,
         "warnings": []
       },
       "state": "current",
@@ -89,16 +89,16 @@
         "issues": []
       },
       "window": {
-        "start": "2026-09-06T08:26:24.862Z",
-        "end": "2028-01-09T08:26:24.862Z"
+        "start": "2026-09-05T01:29:09.642Z",
+        "end": "2028-01-08T01:29:09.642Z"
       },
-      "updatedAt": "2026-12-05T08:26:24.862Z",
+      "updatedAt": "2026-12-07T19:54:41.301Z",
       "coverage": {
         "version": 1,
         "eventCount": 1,
         "upcomingCount": 1,
         "previousUpcomingCount": 1,
-        "comparedThrough": "2028-01-08T01:29:09.642Z",
+        "comparedThrough": "2028-01-06T22:02:22.234Z",
         "warnings": []
       },
       "state": "current",
@@ -109,15 +109,15 @@
       "name": "Club events",
       "url": "",
       "window": {
-        "start": "2026-09-06T08:26:24.862Z",
-        "end": "2028-01-09T08:26:24.862Z"
+        "start": "2026-09-08T19:54:41.301Z",
+        "end": "2028-01-11T19:54:41.301Z"
       },
       "excludedCount": 0,
-      "updatedAt": "2026-12-05T08:26:24.862Z",
+      "updatedAt": "2026-12-07T19:54:41.301Z",
       "coverage": {
         "version": 1,
-        "eventCount": 0,
-        "upcomingCount": 0,
+        "eventCount": 1,
+        "upcomingCount": 1,
         "previousUpcomingCount": 0,
         "comparedThrough": "2028-01-08T01:29:09.642Z",
         "warnings": []
@@ -130,11 +130,11 @@
       "name": "Community events",
       "url": "",
       "window": {
-        "start": "2026-09-06T08:26:24.862Z",
-        "end": "2028-01-09T08:26:24.862Z"
+        "start": "2026-09-08T19:54:41.301Z",
+        "end": "2028-01-11T19:54:41.301Z"
       },
       "excludedCount": 0,
-      "updatedAt": "2026-12-05T08:26:24.862Z",
+      "updatedAt": "2026-12-07T19:54:41.301Z",
       "coverage": {
         "version": 1,
         "eventCount": 0,
@@ -151,11 +151,11 @@
       "name": "CTSG events",
       "url": "",
       "window": {
-        "start": "2026-09-06T08:26:24.862Z",
-        "end": "2028-01-09T08:26:24.862Z"
+        "start": "2026-09-08T19:54:41.301Z",
+        "end": "2028-01-11T19:54:41.301Z"
       },
       "excludedCount": 0,
-      "updatedAt": "2026-12-05T08:26:24.862Z",
+      "updatedAt": "2026-12-07T19:54:41.301Z",
       "coverage": {
         "version": 1,
         "eventCount": 0,
@@ -177,7 +177,7 @@
         "end": "2028-01-09T08:26:24.862Z"
       },
       "excludedCount": 0,
-      "updatedAt": "2026-12-05T08:26:24.862Z",
+      "updatedAt": "2026-12-07T19:54:41.301Z",
       "coverage": {
         "version": 1,
         "eventCount": 25,
@@ -198,7 +198,7 @@
         "end": "2028-01-09T08:26:24.862Z"
       },
       "excludedCount": 0,
-      "updatedAt": "2026-12-05T08:26:24.862Z",
+      "updatedAt": "2026-12-07T19:54:41.301Z",
       "coverage": {
         "version": 1,
         "eventCount": 0,
@@ -217,16 +217,16 @@
       "fetchedCount": 19,
       "excludedCount": 0,
       "window": {
-        "start": "2026-09-06T08:26:24.862Z",
-        "end": "2028-01-09T08:26:24.862Z"
+        "start": "2026-08-31T07:57:27.642Z",
+        "end": "2028-01-03T07:57:27.642Z"
       },
-      "updatedAt": "2026-12-05T08:26:24.862Z",
+      "updatedAt": "2026-12-07T19:54:41.301Z",
       "coverage": {
         "version": 1,
         "eventCount": 1,
         "upcomingCount": 1,
         "previousUpcomingCount": 1,
-        "comparedThrough": "2028-01-03T07:57:27.642Z",
+        "comparedThrough": "2027-12-31T08:53:46.054Z",
         "warnings": []
       },
       "state": "current",
@@ -239,16 +239,16 @@
       "fetchedCount": 24,
       "excludedCount": 0,
       "window": {
-        "start": "2026-09-06T08:26:24.862Z",
-        "end": "2028-01-09T08:26:24.862Z"
+        "start": "2026-09-03T22:02:22.234Z",
+        "end": "2028-01-06T22:02:22.234Z"
       },
-      "updatedAt": "2026-12-05T08:26:24.862Z",
+      "updatedAt": "2026-12-07T19:54:41.301Z",
       "coverage": {
         "version": 1,
         "eventCount": 1,
         "upcomingCount": 1,
-        "previousUpcomingCount": 1,
-        "comparedThrough": "2028-01-06T22:02:22.234Z",
+        "previousUpcomingCount": 0,
+        "comparedThrough": "2027-12-25T07:45:20.875Z",
         "warnings": []
       },
       "state": "current",
@@ -2256,6 +2256,19 @@
         "CTSAA"
       ],
       "detailsRedacted": true
+    },
+    {
+      "id": "notion:42e0b1bd-6791-8128-b7e8-c6715dc5d981",
+      "source": "clubs",
+      "category": "Club events",
+      "title": "Project Making Workshop with GradBuddy",
+      "start": "2026-12-07T21:00:00.000Z",
+      "end": "2026-12-07T22:30:00.000Z",
+      "allDay": false,
+      "description": "A hands-on workshop where Cornell Tech students use GradBuddy (gradbuddy.dev, built by Wally) to pick one portfolio project matched to their resume and the role they want. Attendees map their target role, choose a project, and start building it in the room so it can go live on their portfolio before winter break. Free, no coding needed; bring a laptop and resume. Light snacks for attendees.",
+      "location": "Bloomberg 081, Cornell Tech",
+      "organizer": "",
+      "url": "https://cornelltech.campusgroups.com/rsvp?id=2133157"
     },
     {
       "id": "academic:2026–2027:Fall 2026: Study days",

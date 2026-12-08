@@ -16,18 +16,6 @@
           "url": "https://registrar.cornell.edu/calendars-exams/academic-calendar"
         },
         {
-          "id": "academic:2026–2027:Fall 2026: Last day of instruction for classes in first-year writing seminar, project session full, and regular session",
-          "source": "academic",
-          "category": "Academic dates",
-          "title": "Fall 2026: Last day of instruction for classes in first-year writing seminar, project session full, and regular session",
-          "start": "2026-12-07",
-          "end": "2026-12-08",
-          "allDay": true,
-          "description": "Cornell University Registrar academic calendar. Enrollment opening windows are filtered to Graduate/Professional/Cornell Tech. Course-session and program-specific dates may differ; exam periods are not individual course exam appointments.",
-          "location": "",
-          "url": "https://registrar.cornell.edu/calendars-exams/academic-calendar"
-        },
-        {
           "id": "academic:2026–2027:Fall 2026: Study days",
           "source": "academic",
           "category": "Academic dates",
@@ -306,17 +294,17 @@
       ],
       "academicYear": "2026–2027",
       "window": {
-        "start": "2026-09-06T08:26:24.862Z",
-        "end": "2028-01-09T08:26:24.862Z"
+        "start": "2026-09-09T11:16:51.102Z",
+        "end": "2028-01-12T11:16:51.102Z"
       },
       "excludedCount": 0,
-      "updatedAt": "2026-12-05T08:26:24.862Z",
+      "updatedAt": "2026-12-08T11:16:51.102Z",
       "coverage": {
         "version": 1,
-        "eventCount": 25,
-        "upcomingCount": 25,
-        "previousUpcomingCount": 25,
-        "comparedThrough": "2028-01-04T08:59:41.888Z",
+        "eventCount": 24,
+        "upcomingCount": 24,
+        "previousUpcomingCount": 24,
+        "comparedThrough": "2028-01-09T08:26:24.862Z",
         "warnings": []
       }
     },
@@ -375,33 +363,19 @@
       }
     },
     "clubs": {
-      "events": [
-        {
-          "id": "notion:42e0b1bd-6791-8128-b7e8-c6715dc5d981",
-          "source": "clubs",
-          "category": "Club events",
-          "title": "Project Making Workshop with GradBuddy",
-          "start": "2026-12-07T21:00:00.000Z",
-          "end": "2026-12-07T22:30:00.000Z",
-          "allDay": false,
-          "description": "A hands-on workshop where Cornell Tech students use GradBuddy (gradbuddy.dev, built by Wally) to pick one portfolio project matched to their resume and the role they want. Attendees map their target role, choose a project, and start building it in the room so it can go live on their portfolio before winter break. Free, no coding needed; bring a laptop and resume. Light snacks for attendees.",
-          "location": "Bloomberg 081, Cornell Tech",
-          "organizer": "",
-          "url": "https://cornelltech.campusgroups.com/rsvp?id=2133157"
-        }
-      ],
+      "events": [],
       "window": {
-        "start": "2026-09-08T19:54:41.301Z",
-        "end": "2028-01-11T19:54:41.301Z"
+        "start": "2026-09-09T11:16:51.102Z",
+        "end": "2028-01-12T11:16:51.102Z"
       },
       "excludedCount": 0,
-      "updatedAt": "2026-12-07T19:54:41.301Z",
+      "updatedAt": "2026-12-08T11:16:51.102Z",
       "coverage": {
         "version": 1,
-        "eventCount": 1,
-        "upcomingCount": 1,
+        "eventCount": 0,
+        "upcomingCount": 0,
         "previousUpcomingCount": 0,
-        "comparedThrough": "2028-01-08T01:29:09.642Z",
+        "comparedThrough": "2028-01-11T19:54:41.301Z",
         "warnings": []
       }
     },
@@ -476,38 +450,20 @@
       }
     },
     "student-affairs-students": {
-      "events": [
-        {
-          "id": "student-affairs:612104fd39a702e83e5cecdb865b10b99102026_12:29:22_PM@campusgroups.com",
-          "source": "student-affairs",
-          "category": "School events",
-          "title": "Stress Less for Success: Hot Chocolate!",
-          "start": "2026-12-07T18:00:00.000Z",
-          "end": "2026-12-07T20:00:00.000Z",
-          "allDay": false,
-          "description": "See the official event page for details, eligibility, and registration. Cornell sign-in may be required.",
-          "location": "See event page for location",
-          "url": "https://cornelltech.campusgroups.com/rsvp?id=2133000",
-          "audienceTags": [],
-          "departmentAcronyms": [
-            "CTSAA"
-          ],
-          "detailsRedacted": true
-        }
-      ],
+      "events": [],
       "fetchedCount": 19,
       "excludedCount": 0,
       "window": {
-        "start": "2026-08-31T07:57:27.642Z",
-        "end": "2028-01-03T07:57:27.642Z"
+        "start": "2026-09-09T11:16:51.102Z",
+        "end": "2028-01-12T11:16:51.102Z"
       },
-      "updatedAt": "2026-11-29T07:57:27.642Z",
+      "updatedAt": "2026-12-08T11:16:51.102Z",
       "coverage": {
         "version": 1,
-        "eventCount": 1,
-        "upcomingCount": 1,
-        "previousUpcomingCount": 1,
-        "comparedThrough": "2027-12-31T08:53:46.054Z",
+        "eventCount": 0,
+        "upcomingCount": 0,
+        "previousUpcomingCount": 0,
+        "comparedThrough": "2028-01-03T07:57:27.642Z",
         "warnings": []
       }
     },
@@ -544,29 +500,29 @@
           "audienceTags": []
         }
       ],
-      "fetchedCount": 13,
-      "excludedCount": 12,
+      "fetchedCount": 12,
+      "excludedCount": 11,
       "failedCount": 0,
       "warnings": [],
       "diagnostics": {
-        "fetchedCount": 13,
-        "excludedCount": 12,
+        "fetchedCount": 12,
+        "excludedCount": 11,
         "importedCount": 1,
         "pagesFetched": 1,
         "failedCount": 0,
         "issues": []
       },
       "window": {
-        "start": "2026-09-05T01:29:09.642Z",
-        "end": "2028-01-08T01:29:09.642Z"
+        "start": "2026-09-09T11:16:51.102Z",
+        "end": "2028-01-12T11:16:51.102Z"
       },
-      "updatedAt": "2026-12-04T01:29:09.642Z",
+      "updatedAt": "2026-12-08T11:16:51.102Z",
       "coverage": {
         "version": 1,
         "eventCount": 1,
         "upcomingCount": 1,
         "previousUpcomingCount": 1,
-        "comparedThrough": "2028-01-06T22:02:22.234Z",
+        "comparedThrough": "2028-01-08T01:29:09.642Z",
         "warnings": []
       }
     }
@@ -662,6 +618,22 @@
         "title": "Fall 2026: Last day of instruction for classes in 7 week 2 session",
         "start": "2026-12-04",
         "end": "2026-12-05",
+        "allDay": true,
+        "description": "Cornell University Registrar academic calendar. Enrollment opening windows are filtered to Graduate/Professional/Cornell Tech. Course-session and program-specific dates may differ; exam periods are not individual course exam appointments.",
+        "location": "",
+        "url": "https://registrar.cornell.edu/calendars-exams/academic-calendar"
+      }
+    },
+    "calendar-archive-v1:academic:academic%3A2026%E2%80%932027%3AFall%202026%3A%20Last%20day%20of%20instruction%20for%20classes%20in%20first-year%20writing%20seminar%2C%20project%20session%20full%2C%20and%20regular%20session": {
+      "source": "academic",
+      "archivedAt": "2026-12-08T11:16:51.102Z",
+      "event": {
+        "id": "academic:2026–2027:Fall 2026: Last day of instruction for classes in first-year writing seminar, project session full, and regular session",
+        "source": "academic",
+        "category": "Academic dates",
+        "title": "Fall 2026: Last day of instruction for classes in first-year writing seminar, project session full, and regular session",
+        "start": "2026-12-07",
+        "end": "2026-12-08",
         "allDay": true,
         "description": "Cornell University Registrar academic calendar. Enrollment opening windows are filtered to Graduate/Professional/Cornell Tech. Course-session and program-specific dates may differ; exam periods are not individual course exam appointments.",
         "location": "",
@@ -2256,6 +2228,23 @@
         "url": ""
       }
     },
+    "calendar-archive-v1:clubs:notion%3A42e0b1bd-6791-8128-b7e8-c6715dc5d981": {
+      "source": "clubs",
+      "archivedAt": "2026-12-08T11:16:51.102Z",
+      "event": {
+        "id": "notion:42e0b1bd-6791-8128-b7e8-c6715dc5d981",
+        "source": "clubs",
+        "category": "Club events",
+        "title": "Project Making Workshop with GradBuddy",
+        "start": "2026-12-07T21:00:00.000Z",
+        "end": "2026-12-07T22:30:00.000Z",
+        "allDay": false,
+        "description": "A hands-on workshop where Cornell Tech students use GradBuddy (gradbuddy.dev, built by Wally) to pick one portfolio project matched to their resume and the role they want. Attendees map their target role, choose a project, and start building it in the room so it can go live on their portfolio before winter break. Free, no coding needed; bring a laptop and resume. Light snacks for attendees.",
+        "location": "Bloomberg 081, Cornell Tech",
+        "organizer": "",
+        "url": "https://cornelltech.campusgroups.com/rsvp?id=2133157"
+      }
+    },
     "calendar-archive-v1:ctsg:notion%3A3f40b1bd-6791-804d-bfba-d80ecab5361f": {
       "source": "ctsg",
       "archivedAt": "2026-11-05T18:48:24.433Z",
@@ -2599,6 +2588,27 @@
         "audienceTags": [
           "JCTMBA'27"
         ],
+        "departmentAcronyms": [
+          "CTSAA"
+        ],
+        "detailsRedacted": true
+      }
+    },
+    "calendar-archive-v1:student-affairs-students:student-affairs%3A612104fd39a702e83e5cecdb865b10b99102026_12%3A29%3A22_PM%40campusgroups.com": {
+      "source": "student-affairs-students",
+      "archivedAt": "2026-12-08T11:16:51.102Z",
+      "event": {
+        "id": "student-affairs:612104fd39a702e83e5cecdb865b10b99102026_12:29:22_PM@campusgroups.com",
+        "source": "student-affairs",
+        "category": "School events",
+        "title": "Stress Less for Success: Hot Chocolate!",
+        "start": "2026-12-07T18:00:00.000Z",
+        "end": "2026-12-07T20:00:00.000Z",
+        "allDay": false,
+        "description": "See the official event page for details, eligibility, and registration. Cornell sign-in may be required.",
+        "location": "See event page for location",
+        "url": "https://cornelltech.campusgroups.com/rsvp?id=2133000",
+        "audienceTags": [],
         "departmentAcronyms": [
           "CTSAA"
         ],
@@ -3664,7 +3674,7 @@
   },
   "notion": {
     "clubs": {
-      "cursor": "2026-12-07T19:53:00.000Z",
+      "cursor": "2026-12-07T19:55:00.000Z",
       "versions": {
         "3fc0b1bd-6791-8141-9d78-ddbf1d3d0607": "2026-10-19T20:23:00.000Z",
         "3ff0b1bd-6791-8154-ab92-e0fe7493abb1": "2026-10-20T20:06:00.000Z",
@@ -3696,7 +3706,7 @@
         "41e0b1bd-6791-8180-855d-c3fb2b21c496": "2026-11-24T01:04:00.000Z",
         "41d0b1bd-6791-8171-9f78-eaa8b852e735": "2026-11-24T01:04:00.000Z",
         "4230b1bd-6791-816b-844c-f0a24d92d2c4": "2026-11-25T17:00:00.000Z",
-        "42e0b1bd-6791-8128-b7e8-c6715dc5d981": "2026-12-07T19:53:00.000Z"
+        "42e0b1bd-6791-8128-b7e8-c6715dc5d981": "2026-12-07T19:55:00.000Z"
       }
     },
     "community": {

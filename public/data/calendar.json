@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-07T19:54:41.301Z",
+  "generatedAt": "2026-12-08T11:16:51.102Z",
   "window": {
     "start": "2026-07-17T16:00:00.000Z",
-    "end": "2028-01-11T19:54:41.301Z"
+    "end": "2028-01-12T11:16:51.102Z"
   },
   "timeZone": "America/New_York",
   "sources": [
@@ -12,17 +12,17 @@
       "url": "https://cornelltech.campusgroups.com/ical/cornelltech/ical_club_37005.ics",
       "fetchedCount": 18,
       "window": {
-        "start": "2026-08-31T07:57:27.642Z",
-        "end": "2028-01-03T07:57:27.642Z"
+        "start": "2026-09-09T11:16:51.102Z",
+        "end": "2028-01-12T11:16:51.102Z"
       },
       "excludedCount": 0,
-      "updatedAt": "2026-12-07T19:54:41.301Z",
+      "updatedAt": "2026-12-08T11:16:51.102Z",
       "coverage": {
         "version": 1,
         "eventCount": 0,
         "upcomingCount": 0,
         "previousUpcomingCount": 0,
-        "comparedThrough": "2027-12-29T10:25:25.342Z",
+        "comparedThrough": "2028-01-03T07:57:27.642Z",
         "warnings": []
       },
       "state": "current",
@@ -34,17 +34,17 @@
       "url": "https://cornelltech.campusgroups.com/ical/cornelltech/ical_club_73165.ics",
       "fetchedCount": 8,
       "window": {
-        "start": "2026-09-02T16:38:38.537Z",
-        "end": "2028-01-05T16:38:38.537Z"
+        "start": "2026-09-09T11:16:51.102Z",
+        "end": "2028-01-12T11:16:51.102Z"
       },
       "excludedCount": 0,
-      "updatedAt": "2026-12-07T19:54:41.301Z",
+      "updatedAt": "2026-12-08T11:16:51.102Z",
       "coverage": {
         "version": 1,
         "eventCount": 0,
         "upcomingCount": 0,
         "previousUpcomingCount": 0,
-        "comparedThrough": "2027-12-22T08:29:14.799Z",
+        "comparedThrough": "2028-01-05T16:38:38.537Z",
         "warnings": []
       },
       "state": "current",
@@ -56,17 +56,17 @@
       "url": "https://cornelltech.campusgroups.com/ical/cornelltech/ical_club_20032.ics",
       "fetchedCount": 0,
       "window": {
-        "start": "2026-07-02T21:26:04.604Z",
-        "end": "2027-11-04T21:26:04.604Z"
+        "start": "2026-09-09T11:16:51.102Z",
+        "end": "2028-01-12T11:16:51.102Z"
       },
       "excludedCount": 0,
-      "updatedAt": "2026-12-07T19:54:41.301Z",
+      "updatedAt": "2026-12-08T11:16:51.102Z",
       "coverage": {
         "version": 1,
         "eventCount": 0,
         "upcomingCount": 0,
-        "previousUpcomingCount": null,
-        "comparedThrough": null,
+        "previousUpcomingCount": 0,
+        "comparedThrough": "2027-11-04T21:26:04.604Z",
         "warnings": []
       },
       "state": "current",
@@ -76,29 +76,29 @@
       "id": "tech-events",
       "name": "Cornell Tech events",
       "url": "https://tech.cornell.edu/events/",
-      "fetchedCount": 13,
-      "excludedCount": 12,
+      "fetchedCount": 12,
+      "excludedCount": 11,
       "failedCount": 0,
       "warnings": [],
       "diagnostics": {
-        "fetchedCount": 13,
-        "excludedCount": 12,
+        "fetchedCount": 12,
+        "excludedCount": 11,
         "importedCount": 1,
         "pagesFetched": 1,
         "failedCount": 0,
         "issues": []
       },
       "window": {
-        "start": "2026-09-05T01:29:09.642Z",
-        "end": "2028-01-08T01:29:09.642Z"
+        "start": "2026-09-09T11:16:51.102Z",
+        "end": "2028-01-12T11:16:51.102Z"
       },
-      "updatedAt": "2026-12-07T19:54:41.301Z",
+      "updatedAt": "2026-12-08T11:16:51.102Z",
       "coverage": {
         "version": 1,
         "eventCount": 1,
         "upcomingCount": 1,
         "previousUpcomingCount": 1,
-        "comparedThrough": "2028-01-06T22:02:22.234Z",
+        "comparedThrough": "2028-01-08T01:29:09.642Z",
         "warnings": []
       },
       "state": "current",
@@ -109,32 +109,32 @@
       "name": "Club events",
       "url": "",
       "window": {
-        "start": "2026-09-08T19:54:41.301Z",
-        "end": "2028-01-11T19:54:41.301Z"
+        "start": "2026-09-09T11:16:51.102Z",
+        "end": "2028-01-12T11:16:51.102Z"
       },
       "excludedCount": 0,
-      "updatedAt": "2026-12-07T19:54:41.301Z",
+      "updatedAt": "2026-12-08T11:16:51.102Z",
       "coverage": {
         "version": 1,
-        "eventCount": 1,
-        "upcomingCount": 1,
+        "eventCount": 0,
+        "upcomingCount": 0,
         "previousUpcomingCount": 0,
-        "comparedThrough": "2028-01-08T01:29:09.642Z",
+        "comparedThrough": "2028-01-11T19:54:41.301Z",
         "warnings": []
       },
       "state": "current",
-      "archivedCount": 30
+      "archivedCount": 31
     },
     {
       "id": "community",
       "name": "Community events",
       "url": "",
       "window": {
-        "start": "2026-09-08T19:54:41.301Z",
-        "end": "2028-01-11T19:54:41.301Z"
+        "start": "2026-09-09T11:16:51.102Z",
+        "end": "2028-01-12T11:16:51.102Z"
       },
       "excludedCount": 0,
-      "updatedAt": "2026-12-07T19:54:41.301Z",
+      "updatedAt": "2026-12-08T11:16:51.102Z",
       "coverage": {
         "version": 1,
         "eventCount": 0,
@@ -151,11 +151,11 @@
       "name": "CTSG events",
       "url": "",
       "window": {
-        "start": "2026-09-08T19:54:41.301Z",
-        "end": "2028-01-11T19:54:41.301Z"
+        "start": "2026-09-09T11:16:51.102Z",
+        "end": "2028-01-12T11:16:51.102Z"
       },
       "excludedCount": 0,
-      "updatedAt": "2026-12-07T19:54:41.301Z",
+      "updatedAt": "2026-12-08T11:16:51.102Z",
       "coverage": {
         "version": 1,
         "eventCount": 0,
@@ -173,38 +173,38 @@
       "url": "https://registrar.cornell.edu/calendars-exams/academic-calendar",
       "academicYear": "2026–2027",
       "window": {
-        "start": "2026-09-06T08:26:24.862Z",
-        "end": "2028-01-09T08:26:24.862Z"
+        "start": "2026-09-09T11:16:51.102Z",
+        "end": "2028-01-12T11:16:51.102Z"
       },
       "excludedCount": 0,
-      "updatedAt": "2026-12-07T19:54:41.301Z",
+      "updatedAt": "2026-12-08T11:16:51.102Z",
       "coverage": {
         "version": 1,
-        "eventCount": 25,
-        "upcomingCount": 25,
-        "previousUpcomingCount": 25,
-        "comparedThrough": "2028-01-04T08:59:41.888Z",
+        "eventCount": 24,
+        "upcomingCount": 24,
+        "previousUpcomingCount": 24,
+        "comparedThrough": "2028-01-09T08:26:24.862Z",
         "warnings": []
       },
       "state": "current",
-      "archivedCount": 17
+      "archivedCount": 18
     },
     {
       "id": "tech-academic",
       "name": "Cornell Tech academic dates",
       "url": "https://studentaffairs.tech.cornell.edu/academics/academic-calendar/",
       "window": {
-        "start": "2026-09-06T08:26:24.862Z",
-        "end": "2028-01-09T08:26:24.862Z"
+        "start": "2026-09-09T11:16:51.102Z",
+        "end": "2028-01-12T11:16:51.102Z"
       },
       "excludedCount": 0,
-      "updatedAt": "2026-12-07T19:54:41.301Z",
+      "updatedAt": "2026-12-08T11:16:51.102Z",
       "coverage": {
         "version": 1,
         "eventCount": 0,
         "upcomingCount": 0,
         "previousUpcomingCount": 0,
-        "comparedThrough": "2027-12-19T07:01:21.039Z",
+        "comparedThrough": "2028-01-09T08:26:24.862Z",
         "warnings": []
       },
       "state": "current",
@@ -217,20 +217,20 @@
       "fetchedCount": 19,
       "excludedCount": 0,
       "window": {
-        "start": "2026-08-31T07:57:27.642Z",
-        "end": "2028-01-03T07:57:27.642Z"
+        "start": "2026-09-09T11:16:51.102Z",
+        "end": "2028-01-12T11:16:51.102Z"
       },
-      "updatedAt": "2026-12-07T19:54:41.301Z",
+      "updatedAt": "2026-12-08T11:16:51.102Z",
       "coverage": {
         "version": 1,
-        "eventCount": 1,
-        "upcomingCount": 1,
-        "previousUpcomingCount": 1,
-        "comparedThrough": "2027-12-31T08:53:46.054Z",
+        "eventCount": 0,
+        "upcomingCount": 0,
+        "previousUpcomingCount": 0,
+        "comparedThrough": "2028-01-03T07:57:27.642Z",
         "warnings": []
       },
       "state": "current",
-      "archivedCount": 23
+      "archivedCount": 24
     },
     {
       "id": "career-management-students",
@@ -239,16 +239,16 @@
       "fetchedCount": 24,
       "excludedCount": 0,
       "window": {
-        "start": "2026-09-03T22:02:22.234Z",
-        "end": "2028-01-06T22:02:22.234Z"
+        "start": "2026-09-09T11:16:51.102Z",
+        "end": "2028-01-12T11:16:51.102Z"
       },
-      "updatedAt": "2026-12-07T19:54:41.301Z",
+      "updatedAt": "2026-12-08T11:16:51.102Z",
       "coverage": {
         "version": 1,
         "eventCount": 1,
         "upcomingCount": 1,
-        "previousUpcomingCount": 0,
-        "comparedThrough": "2027-12-25T07:45:20.875Z",
+        "previousUpcomingCount": 1,
+        "comparedThrough": "2028-01-06T22:02:22.234Z",
         "warnings": []
       },
       "state": "current",

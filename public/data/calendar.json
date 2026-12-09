@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-08T11:16:51.102Z",
+  "generatedAt": "2026-12-09T11:59:05.917Z",
   "window": {
     "start": "2026-07-17T16:00:00.000Z",
-    "end": "2028-01-12T11:16:51.102Z"
+    "end": "2028-01-13T11:59:05.917Z"
   },
   "timeZone": "America/New_York",
   "sources": [
@@ -12,11 +12,11 @@
       "url": "https://cornelltech.campusgroups.com/ical/cornelltech/ical_club_37005.ics",
       "fetchedCount": 18,
       "window": {
-        "start": "2026-09-09T11:16:51.102Z",
-        "end": "2028-01-12T11:16:51.102Z"
+        "start": "2026-09-10T11:59:05.917Z",
+        "end": "2028-01-13T11:59:05.917Z"
       },
       "excludedCount": 0,
-      "updatedAt": "2026-12-08T11:16:51.102Z",
+      "updatedAt": "2026-12-09T11:59:05.917Z",
       "coverage": {
         "version": 1,
         "eventCount": 0,
@@ -34,11 +34,11 @@
       "url": "https://cornelltech.campusgroups.com/ical/cornelltech/ical_club_73165.ics",
       "fetchedCount": 8,
       "window": {
-        "start": "2026-09-09T11:16:51.102Z",
-        "end": "2028-01-12T11:16:51.102Z"
+        "start": "2026-09-10T11:59:05.917Z",
+        "end": "2028-01-13T11:59:05.917Z"
       },
       "excludedCount": 0,
-      "updatedAt": "2026-12-08T11:16:51.102Z",
+      "updatedAt": "2026-12-09T11:59:05.917Z",
       "coverage": {
         "version": 1,
         "eventCount": 0,
@@ -56,11 +56,11 @@
       "url": "https://cornelltech.campusgroups.com/ical/cornelltech/ical_club_20032.ics",
       "fetchedCount": 0,
       "window": {
-        "start": "2026-09-09T11:16:51.102Z",
-        "end": "2028-01-12T11:16:51.102Z"
+        "start": "2026-09-10T11:59:05.917Z",
+        "end": "2028-01-13T11:59:05.917Z"
       },
       "excludedCount": 0,
-      "updatedAt": "2026-12-08T11:16:51.102Z",
+      "updatedAt": "2026-12-09T11:59:05.917Z",
       "coverage": {
         "version": 1,
         "eventCount": 0,
@@ -89,16 +89,16 @@
         "issues": []
       },
       "window": {
-        "start": "2026-09-09T11:16:51.102Z",
-        "end": "2028-01-12T11:16:51.102Z"
+        "start": "2026-09-10T11:59:05.917Z",
+        "end": "2028-01-13T11:59:05.917Z"
       },
-      "updatedAt": "2026-12-08T11:16:51.102Z",
+      "updatedAt": "2026-12-09T11:59:05.917Z",
       "coverage": {
         "version": 1,
         "eventCount": 1,
         "upcomingCount": 1,
         "previousUpcomingCount": 1,
-        "comparedThrough": "2028-01-08T01:29:09.642Z",
+        "comparedThrough": "2028-01-12T11:16:51.102Z",
         "warnings": []
       },
       "state": "current",
@@ -109,17 +109,17 @@
       "name": "Club events",
       "url": "",
       "window": {
-        "start": "2026-09-09T11:16:51.102Z",
-        "end": "2028-01-12T11:16:51.102Z"
+        "start": "2026-09-10T11:59:05.917Z",
+        "end": "2028-01-13T11:59:05.917Z"
       },
       "excludedCount": 0,
-      "updatedAt": "2026-12-08T11:16:51.102Z",
+      "updatedAt": "2026-12-09T11:59:05.917Z",
       "coverage": {
         "version": 1,
         "eventCount": 0,
         "upcomingCount": 0,
         "previousUpcomingCount": 0,
-        "comparedThrough": "2028-01-11T19:54:41.301Z",
+        "comparedThrough": "2028-01-12T11:16:51.102Z",
         "warnings": []
       },
       "state": "current",
@@ -130,11 +130,11 @@
       "name": "Community events",
       "url": "",
       "window": {
-        "start": "2026-09-09T11:16:51.102Z",
-        "end": "2028-01-12T11:16:51.102Z"
+        "start": "2026-09-10T11:59:05.917Z",
+        "end": "2028-01-13T11:59:05.917Z"
       },
       "excludedCount": 0,
-      "updatedAt": "2026-12-08T11:16:51.102Z",
+      "updatedAt": "2026-12-09T11:59:05.917Z",
       "coverage": {
         "version": 1,
         "eventCount": 0,
@@ -151,11 +151,11 @@
       "name": "CTSG events",
       "url": "",
       "window": {
-        "start": "2026-09-09T11:16:51.102Z",
-        "end": "2028-01-12T11:16:51.102Z"
+        "start": "2026-09-10T11:59:05.917Z",
+        "end": "2028-01-13T11:59:05.917Z"
       },
       "excludedCount": 0,
-      "updatedAt": "2026-12-08T11:16:51.102Z",
+      "updatedAt": "2026-12-09T11:59:05.917Z",
       "coverage": {
         "version": 1,
         "eventCount": 0,
@@ -173,17 +173,17 @@
       "url": "https://registrar.cornell.edu/calendars-exams/academic-calendar",
       "academicYear": "2026–2027",
       "window": {
-        "start": "2026-09-09T11:16:51.102Z",
-        "end": "2028-01-12T11:16:51.102Z"
+        "start": "2026-09-10T11:59:05.917Z",
+        "end": "2028-01-13T11:59:05.917Z"
       },
       "excludedCount": 0,
-      "updatedAt": "2026-12-08T11:16:51.102Z",
+      "updatedAt": "2026-12-09T11:59:05.917Z",
       "coverage": {
         "version": 1,
         "eventCount": 24,
         "upcomingCount": 24,
         "previousUpcomingCount": 24,
-        "comparedThrough": "2028-01-09T08:26:24.862Z",
+        "comparedThrough": "2028-01-12T11:16:51.102Z",
         "warnings": []
       },
       "state": "current",
@@ -194,15 +194,15 @@
       "name": "Cornell Tech academic dates",
       "url": "https://studentaffairs.tech.cornell.edu/academics/academic-calendar/",
       "window": {
-        "start": "2026-09-09T11:16:51.102Z",
-        "end": "2028-01-12T11:16:51.102Z"
+        "start": "2026-09-10T11:59:05.917Z",
+        "end": "2028-01-13T11:59:05.917Z"
       },
       "excludedCount": 0,
-      "updatedAt": "2026-12-08T11:16:51.102Z",
+      "updatedAt": "2026-12-09T11:59:05.917Z",
       "coverage": {
         "version": 1,
-        "eventCount": 0,
-        "upcomingCount": 0,
+        "eventCount": 3,
+        "upcomingCount": 3,
         "previousUpcomingCount": 0,
         "comparedThrough": "2028-01-09T08:26:24.862Z",
         "warnings": []
@@ -217,16 +217,16 @@
       "fetchedCount": 19,
       "excludedCount": 0,
       "window": {
-        "start": "2026-09-09T11:16:51.102Z",
-        "end": "2028-01-12T11:16:51.102Z"
+        "start": "2026-09-10T11:59:05.917Z",
+        "end": "2028-01-13T11:59:05.917Z"
       },
-      "updatedAt": "2026-12-08T11:16:51.102Z",
+      "updatedAt": "2026-12-09T11:59:05.917Z",
       "coverage": {
         "version": 1,
         "eventCount": 0,
         "upcomingCount": 0,
         "previousUpcomingCount": 0,
-        "comparedThrough": "2028-01-03T07:57:27.642Z",
+        "comparedThrough": "2028-01-12T11:16:51.102Z",
         "warnings": []
       },
       "state": "current",
@@ -239,10 +239,10 @@
       "fetchedCount": 24,
       "excludedCount": 0,
       "window": {
-        "start": "2026-09-09T11:16:51.102Z",
-        "end": "2028-01-12T11:16:51.102Z"
+        "start": "2026-09-10T11:59:05.917Z",
+        "end": "2028-01-13T11:59:05.917Z"
       },
-      "updatedAt": "2026-12-08T11:16:51.102Z",
+      "updatedAt": "2026-12-09T11:59:05.917Z",
       "coverage": {
         "version": 1,
         "eventCount": 1,
@@ -2421,6 +2421,18 @@
       "url": "https://registrar.cornell.edu/calendars-exams/academic-calendar"
     },
     {
+      "id": "tech-academic:spring:2027:Maker Day:1",
+      "source": "tech-academic",
+      "category": "Academic dates",
+      "title": "Cornell Tech: Maker Day",
+      "start": "2027-02-25",
+      "end": "2027-02-27",
+      "allDay": true,
+      "description": "Maker Day 1",
+      "location": "",
+      "url": "https://studentaffairs.tech.cornell.edu/academics/academic-calendar/"
+    },
+    {
       "id": "academic:2026–2027:Spring 2027: Last day to add classes and change credits in project session full session",
       "source": "academic",
       "category": "Academic dates",
@@ -2469,6 +2481,18 @@
       "url": "https://registrar.cornell.edu/calendars-exams/academic-calendar"
     },
     {
+      "id": "tech-academic:spring:2027:Maker Day:2",
+      "source": "tech-academic",
+      "category": "Academic dates",
+      "title": "Cornell Tech: Maker Day",
+      "start": "2027-03-18",
+      "end": "2027-03-20",
+      "allDay": true,
+      "description": "Maker Day 2",
+      "location": "",
+      "url": "https://studentaffairs.tech.cornell.edu/academics/academic-calendar/"
+    },
+    {
       "id": "academic:2026–2027:Spring 2027: Last day to change grading basis and drop classes in first-year writing seminar, project session full, and regular session",
       "source": "academic",
       "category": "Academic dates",
@@ -2515,6 +2539,18 @@
       "description": "Cornell University Registrar academic calendar. Enrollment opening windows are filtered to Graduate/Professional/Cornell Tech. Course-session and program-specific dates may differ; exam periods are not individual course exam appointments.",
       "location": "",
       "url": "https://registrar.cornell.edu/calendars-exams/academic-calendar"
+    },
+    {
+      "id": "tech-academic:spring:2027:Maker Day:3",
+      "source": "tech-academic",
+      "category": "Academic dates",
+      "title": "Cornell Tech: Maker Day",
+      "start": "2027-05-06",
+      "end": "2027-05-08",
+      "allDay": true,
+      "description": "Maker Day 3",
+      "location": "",
+      "url": "https://studentaffairs.tech.cornell.edu/academics/academic-calendar/"
     },
     {
       "id": "academic:2026–2027:Spring 2027: Last day of instruction for classes in first year writing, project session full, regular and 7 week 2 session",

@@ -16,18 +16,6 @@
           "url": "https://registrar.cornell.edu/calendars-exams/academic-calendar"
         },
         {
-          "id": "academic:2026–2027:Fall 2026: Study days",
-          "source": "academic",
-          "category": "Academic dates",
-          "title": "Fall 2026: Study days",
-          "start": "2026-12-08",
-          "end": "2026-12-11",
-          "allDay": true,
-          "description": "Cornell University Registrar academic calendar. Enrollment opening windows are filtered to Graduate/Professional/Cornell Tech. Course-session and program-specific dates may differ; exam periods are not individual course exam appointments.",
-          "location": "",
-          "url": "https://registrar.cornell.edu/calendars-exams/academic-calendar"
-        },
-        {
           "id": "academic:2026–2027:February Break/No classes",
           "source": "academic",
           "category": "Academic dates",
@@ -294,17 +282,17 @@
       ],
       "academicYear": "2026–2027",
       "window": {
-        "start": "2026-09-09T11:16:51.102Z",
-        "end": "2028-01-12T11:16:51.102Z"
+        "start": "2026-09-12T15:47:17.243Z",
+        "end": "2028-01-15T15:47:17.243Z"
       },
       "excludedCount": 0,
-      "updatedAt": "2026-12-08T11:16:51.102Z",
+      "updatedAt": "2026-12-11T15:47:17.243Z",
       "coverage": {
         "version": 1,
-        "eventCount": 24,
-        "upcomingCount": 24,
-        "previousUpcomingCount": 24,
-        "comparedThrough": "2028-01-09T08:26:24.862Z",
+        "eventCount": 23,
+        "upcomingCount": 23,
+        "previousUpcomingCount": 23,
+        "comparedThrough": "2028-01-12T11:16:51.102Z",
         "warnings": []
       }
     },
@@ -333,8 +321,8 @@
           "source": "career-management",
           "category": "School events",
           "title": "Fireside Chat featuring Eric Kutcher, Senior Partner, and Chair, North America McKinsey & Company",
-          "start": "2027-01-27T18:00:00.000Z",
-          "end": "2027-01-27T19:00:00.000Z",
+          "start": "2027-01-27T17:30:00.000Z",
+          "end": "2027-01-27T18:30:00.000Z",
           "allDay": false,
           "description": "See the official event page for details, eligibility, and registration. Cornell sign-in may be required.",
           "location": "See event page for location",
@@ -349,16 +337,16 @@
       "fetchedCount": 24,
       "excludedCount": 0,
       "window": {
-        "start": "2026-09-03T22:02:22.234Z",
-        "end": "2028-01-06T22:02:22.234Z"
+        "start": "2026-09-12T15:47:17.243Z",
+        "end": "2028-01-15T15:47:17.243Z"
       },
-      "updatedAt": "2026-12-02T22:02:22.234Z",
+      "updatedAt": "2026-12-11T15:47:17.243Z",
       "coverage": {
         "version": 1,
         "eventCount": 1,
         "upcomingCount": 1,
-        "previousUpcomingCount": 0,
-        "comparedThrough": "2027-12-25T07:45:20.875Z",
+        "previousUpcomingCount": 1,
+        "comparedThrough": "2028-01-06T22:02:22.234Z",
         "warnings": []
       }
     },
@@ -522,44 +510,30 @@
       }
     },
     "tech-events": {
-      "events": [
-        {
-          "id": "tech-events:accelerating-bioventure-innovation-final-pitch-event",
-          "source": "tech-events",
-          "category": "Cornell Tech events",
-          "title": "Accelerating BioVenture Innovation Final Pitch Event",
-          "start": "2026-12-10T22:30:00.000Z",
-          "end": "2026-12-11T01:00:00.000Z",
-          "allDay": false,
-          "description": "Accelerating BioVenture Innovation (ABI) is a 15-week course in entrepreneurship training that builds teams around patented technologies from Weill Cornell Medicine, Memorial Sloan Kettering, Rockefeller University, Cornell Tech and Cornell University. The program educates participants on all aspects of launching a company. Teams create pitch decks after weeks of instruction and mentorship from industry experts, and then finalist teams are selected to pitch to a panel of investor judges. The pitches will take place in the Uris Auditorium, 1300 York Ave, New York, NY. Then a networking reception will follow with hors d’oeuvres and beverages at Griffis Faculty Lounge, at the same location.",
-          "location": "Weill Cornell Medicine Uris Auditorium, 1300 York Ave, New York, NY 10065",
-          "url": "https://tech.cornell.edu/events/accelerating-bioventure-innovation-final-pitch-event/",
-          "audienceTags": []
-        }
-      ],
+      "events": [],
       "fetchedCount": 12,
-      "excludedCount": 11,
+      "excludedCount": 12,
       "failedCount": 0,
       "warnings": [],
       "diagnostics": {
         "fetchedCount": 12,
-        "excludedCount": 11,
-        "importedCount": 1,
+        "excludedCount": 12,
+        "importedCount": 0,
         "pagesFetched": 1,
         "failedCount": 0,
         "issues": []
       },
       "window": {
-        "start": "2026-09-09T11:16:51.102Z",
-        "end": "2028-01-12T11:16:51.102Z"
+        "start": "2026-09-12T15:47:17.243Z",
+        "end": "2028-01-15T15:47:17.243Z"
       },
-      "updatedAt": "2026-12-08T11:16:51.102Z",
+      "updatedAt": "2026-12-11T15:47:17.243Z",
       "coverage": {
         "version": 1,
-        "eventCount": 1,
-        "upcomingCount": 1,
-        "previousUpcomingCount": 1,
-        "comparedThrough": "2028-01-08T01:29:09.642Z",
+        "eventCount": 0,
+        "upcomingCount": 0,
+        "previousUpcomingCount": 0,
+        "comparedThrough": "2028-01-12T11:16:51.102Z",
         "warnings": []
       }
     }
@@ -783,6 +757,22 @@
         "title": "Fall 2026: Last day to drop classes in 7 week 1 session",
         "start": "2026-09-21",
         "end": "2026-09-22",
+        "allDay": true,
+        "description": "Cornell University Registrar academic calendar. Enrollment opening windows are filtered to Graduate/Professional/Cornell Tech. Course-session and program-specific dates may differ; exam periods are not individual course exam appointments.",
+        "location": "",
+        "url": "https://registrar.cornell.edu/calendars-exams/academic-calendar"
+      }
+    },
+    "calendar-archive-v1:academic:academic%3A2026%E2%80%932027%3AFall%202026%3A%20Study%20days": {
+      "source": "academic",
+      "archivedAt": "2026-12-11T15:47:17.243Z",
+      "event": {
+        "id": "academic:2026–2027:Fall 2026: Study days",
+        "source": "academic",
+        "category": "Academic dates",
+        "title": "Fall 2026: Study days",
+        "start": "2026-12-08",
+        "end": "2026-12-11",
         "allDay": true,
         "description": "Cornell University Registrar academic calendar. Enrollment opening windows are filtered to Graduate/Professional/Cornell Tech. Course-session and program-specific dates may differ; exam periods are not individual course exam appointments.",
         "location": "",
@@ -3570,6 +3560,23 @@
         "description": "Pre-enrollment for new admits (opens at 9:00am on 7/22 and closes at 4:00pm on 7/23)",
         "location": "",
         "url": "https://studentaffairs.tech.cornell.edu/academics/academic-calendar/"
+      }
+    },
+    "calendar-archive-v1:tech-events:tech-events%3Aaccelerating-bioventure-innovation-final-pitch-event": {
+      "source": "tech-events",
+      "archivedAt": "2026-12-11T15:47:17.243Z",
+      "event": {
+        "id": "tech-events:accelerating-bioventure-innovation-final-pitch-event",
+        "source": "tech-events",
+        "category": "Cornell Tech events",
+        "title": "Accelerating BioVenture Innovation Final Pitch Event",
+        "start": "2026-12-10T22:30:00.000Z",
+        "end": "2026-12-11T01:00:00.000Z",
+        "allDay": false,
+        "description": "Accelerating BioVenture Innovation (ABI) is a 15-week course in entrepreneurship training that builds teams around patented technologies from Weill Cornell Medicine, Memorial Sloan Kettering, Rockefeller University, Cornell Tech and Cornell University. The program educates participants on all aspects of launching a company. Teams create pitch decks after weeks of instruction and mentorship from industry experts, and then finalist teams are selected to pitch to a panel of investor judges. The pitches will take place in the Uris Auditorium, 1300 York Ave, New York, NY. Then a networking reception will follow with hors d’oeuvres and beverages at Griffis Faculty Lounge, at the same location.",
+        "location": "Weill Cornell Medicine Uris Auditorium, 1300 York Ave, New York, NY 10065",
+        "url": "https://tech.cornell.edu/events/accelerating-bioventure-innovation-final-pitch-event/",
+        "audienceTags": []
       }
     },
     "calendar-archive-v1:tech-events:tech-events%3Abreakthroughs-in-cardiovascular-medicine-a-chat-with-barry-s-coller-md": {

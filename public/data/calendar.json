@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-09T11:59:05.917Z",
+  "generatedAt": "2026-12-11T15:47:17.243Z",
   "window": {
     "start": "2026-07-17T16:00:00.000Z",
-    "end": "2028-01-13T11:59:05.917Z"
+    "end": "2028-01-15T15:47:17.243Z"
   },
   "timeZone": "America/New_York",
   "sources": [
@@ -12,11 +12,11 @@
       "url": "https://cornelltech.campusgroups.com/ical/cornelltech/ical_club_37005.ics",
       "fetchedCount": 18,
       "window": {
-        "start": "2026-09-10T11:59:05.917Z",
-        "end": "2028-01-13T11:59:05.917Z"
+        "start": "2026-09-12T15:47:17.243Z",
+        "end": "2028-01-15T15:47:17.243Z"
       },
       "excludedCount": 0,
-      "updatedAt": "2026-12-09T11:59:05.917Z",
+      "updatedAt": "2026-12-11T15:47:17.243Z",
       "coverage": {
         "version": 1,
         "eventCount": 0,
@@ -34,11 +34,11 @@
       "url": "https://cornelltech.campusgroups.com/ical/cornelltech/ical_club_73165.ics",
       "fetchedCount": 8,
       "window": {
-        "start": "2026-09-10T11:59:05.917Z",
-        "end": "2028-01-13T11:59:05.917Z"
+        "start": "2026-09-12T15:47:17.243Z",
+        "end": "2028-01-15T15:47:17.243Z"
       },
       "excludedCount": 0,
-      "updatedAt": "2026-12-09T11:59:05.917Z",
+      "updatedAt": "2026-12-11T15:47:17.243Z",
       "coverage": {
         "version": 1,
         "eventCount": 0,
@@ -56,11 +56,11 @@
       "url": "https://cornelltech.campusgroups.com/ical/cornelltech/ical_club_20032.ics",
       "fetchedCount": 0,
       "window": {
-        "start": "2026-09-10T11:59:05.917Z",
-        "end": "2028-01-13T11:59:05.917Z"
+        "start": "2026-09-12T15:47:17.243Z",
+        "end": "2028-01-15T15:47:17.243Z"
       },
       "excludedCount": 0,
-      "updatedAt": "2026-12-09T11:59:05.917Z",
+      "updatedAt": "2026-12-11T15:47:17.243Z",
       "coverage": {
         "version": 1,
         "eventCount": 0,
@@ -77,43 +77,43 @@
       "name": "Cornell Tech events",
       "url": "https://tech.cornell.edu/events/",
       "fetchedCount": 12,
-      "excludedCount": 11,
+      "excludedCount": 12,
       "failedCount": 0,
       "warnings": [],
       "diagnostics": {
         "fetchedCount": 12,
-        "excludedCount": 11,
-        "importedCount": 1,
+        "excludedCount": 12,
+        "importedCount": 0,
         "pagesFetched": 1,
         "failedCount": 0,
         "issues": []
       },
       "window": {
-        "start": "2026-09-10T11:59:05.917Z",
-        "end": "2028-01-13T11:59:05.917Z"
+        "start": "2026-09-12T15:47:17.243Z",
+        "end": "2028-01-15T15:47:17.243Z"
       },
-      "updatedAt": "2026-12-09T11:59:05.917Z",
+      "updatedAt": "2026-12-11T15:47:17.243Z",
       "coverage": {
         "version": 1,
-        "eventCount": 1,
-        "upcomingCount": 1,
-        "previousUpcomingCount": 1,
+        "eventCount": 0,
+        "upcomingCount": 0,
+        "previousUpcomingCount": 0,
         "comparedThrough": "2028-01-12T11:16:51.102Z",
         "warnings": []
       },
       "state": "current",
-      "archivedCount": 7
+      "archivedCount": 8
     },
     {
       "id": "clubs",
       "name": "Club events",
       "url": "",
       "window": {
-        "start": "2026-09-10T11:59:05.917Z",
-        "end": "2028-01-13T11:59:05.917Z"
+        "start": "2026-09-12T15:47:17.243Z",
+        "end": "2028-01-15T15:47:17.243Z"
       },
       "excludedCount": 0,
-      "updatedAt": "2026-12-09T11:59:05.917Z",
+      "updatedAt": "2026-12-11T15:47:17.243Z",
       "coverage": {
         "version": 1,
         "eventCount": 0,
@@ -130,11 +130,11 @@
       "name": "Community events",
       "url": "",
       "window": {
-        "start": "2026-09-10T11:59:05.917Z",
-        "end": "2028-01-13T11:59:05.917Z"
+        "start": "2026-09-12T15:47:17.243Z",
+        "end": "2028-01-15T15:47:17.243Z"
       },
       "excludedCount": 0,
-      "updatedAt": "2026-12-09T11:59:05.917Z",
+      "updatedAt": "2026-12-11T15:47:17.243Z",
       "coverage": {
         "version": 1,
         "eventCount": 0,
@@ -151,11 +151,11 @@
       "name": "CTSG events",
       "url": "",
       "window": {
-        "start": "2026-09-10T11:59:05.917Z",
-        "end": "2028-01-13T11:59:05.917Z"
+        "start": "2026-09-12T15:47:17.243Z",
+        "end": "2028-01-15T15:47:17.243Z"
       },
       "excludedCount": 0,
-      "updatedAt": "2026-12-09T11:59:05.917Z",
+      "updatedAt": "2026-12-11T15:47:17.243Z",
       "coverage": {
         "version": 1,
         "eventCount": 0,
@@ -173,38 +173,38 @@
       "url": "https://registrar.cornell.edu/calendars-exams/academic-calendar",
       "academicYear": "2026–2027",
       "window": {
-        "start": "2026-09-10T11:59:05.917Z",
-        "end": "2028-01-13T11:59:05.917Z"
+        "start": "2026-09-12T15:47:17.243Z",
+        "end": "2028-01-15T15:47:17.243Z"
       },
       "excludedCount": 0,
-      "updatedAt": "2026-12-09T11:59:05.917Z",
+      "updatedAt": "2026-12-11T15:47:17.243Z",
       "coverage": {
         "version": 1,
-        "eventCount": 24,
-        "upcomingCount": 24,
-        "previousUpcomingCount": 24,
+        "eventCount": 23,
+        "upcomingCount": 23,
+        "previousUpcomingCount": 23,
         "comparedThrough": "2028-01-12T11:16:51.102Z",
         "warnings": []
       },
       "state": "current",
-      "archivedCount": 18
+      "archivedCount": 19
     },
     {
       "id": "tech-academic",
       "name": "Cornell Tech academic dates",
       "url": "https://studentaffairs.tech.cornell.edu/academics/academic-calendar/",
       "window": {
-        "start": "2026-09-10T11:59:05.917Z",
-        "end": "2028-01-13T11:59:05.917Z"
+        "start": "2026-09-12T15:47:17.243Z",
+        "end": "2028-01-15T15:47:17.243Z"
       },
       "excludedCount": 0,
-      "updatedAt": "2026-12-09T11:59:05.917Z",
+      "updatedAt": "2026-12-11T15:47:17.243Z",
       "coverage": {
         "version": 1,
         "eventCount": 3,
         "upcomingCount": 3,
-        "previousUpcomingCount": 0,
-        "comparedThrough": "2028-01-09T08:26:24.862Z",
+        "previousUpcomingCount": 3,
+        "comparedThrough": "2028-01-13T11:59:05.917Z",
         "warnings": []
       },
       "state": "current",
@@ -217,10 +217,10 @@
       "fetchedCount": 19,
       "excludedCount": 0,
       "window": {
-        "start": "2026-09-10T11:59:05.917Z",
-        "end": "2028-01-13T11:59:05.917Z"
+        "start": "2026-09-12T15:47:17.243Z",
+        "end": "2028-01-15T15:47:17.243Z"
       },
-      "updatedAt": "2026-12-09T11:59:05.917Z",
+      "updatedAt": "2026-12-11T15:47:17.243Z",
       "coverage": {
         "version": 1,
         "eventCount": 0,
@@ -239,10 +239,10 @@
       "fetchedCount": 24,
       "excludedCount": 0,
       "window": {
-        "start": "2026-09-10T11:59:05.917Z",
-        "end": "2028-01-13T11:59:05.917Z"
+        "start": "2026-09-12T15:47:17.243Z",
+        "end": "2028-01-15T15:47:17.243Z"
       },
-      "updatedAt": "2026-12-09T11:59:05.917Z",
+      "updatedAt": "2026-12-11T15:47:17.243Z",
       "coverage": {
         "version": 1,
         "eventCount": 1,
@@ -2360,8 +2360,8 @@
       "source": "career-management",
       "category": "School events",
       "title": "Fireside Chat featuring Eric Kutcher, Senior Partner, and Chair, North America McKinsey & Company",
-      "start": "2027-01-27T18:00:00.000Z",
-      "end": "2027-01-27T19:00:00.000Z",
+      "start": "2027-01-27T17:30:00.000Z",
+      "end": "2027-01-27T18:30:00.000Z",
       "allDay": false,
       "description": "See the official event page for details, eligibility, and registration. Cornell sign-in may be required.",
       "location": "See event page for location",

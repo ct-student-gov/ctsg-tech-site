@@ -511,29 +511,29 @@
     },
     "tech-events": {
       "events": [],
-      "fetchedCount": 9,
-      "excludedCount": 9,
+      "fetchedCount": 7,
+      "excludedCount": 7,
       "failedCount": 0,
       "warnings": [],
       "diagnostics": {
-        "fetchedCount": 9,
-        "excludedCount": 9,
+        "fetchedCount": 7,
+        "excludedCount": 7,
         "importedCount": 0,
         "pagesFetched": 1,
         "failedCount": 0,
         "issues": []
       },
       "window": {
-        "start": "2026-09-18T06:37:38.864Z",
-        "end": "2028-01-21T06:37:38.864Z"
+        "start": "2026-09-19T05:54:51.057Z",
+        "end": "2028-01-22T05:54:51.057Z"
       },
-      "updatedAt": "2026-12-17T06:37:38.864Z",
+      "updatedAt": "2026-12-18T05:54:51.057Z",
       "coverage": {
         "version": 1,
         "eventCount": 0,
         "upcomingCount": 0,
         "previousUpcomingCount": 0,
-        "comparedThrough": "2028-01-20T11:55:54.055Z",
+        "comparedThrough": "2028-01-21T06:37:38.864Z",
         "warnings": []
       }
     }

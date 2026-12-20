@@ -4,18 +4,6 @@
     "academic": {
       "events": [
         {
-          "id": "academic:2026–2027:Fall 2026: Final exams",
-          "source": "academic",
-          "category": "Academic dates",
-          "title": "Fall 2026: Final exams",
-          "start": "2026-12-11",
-          "end": "2026-12-20",
-          "allDay": true,
-          "description": "Cornell University Registrar academic calendar. Enrollment opening windows are filtered to Graduate/Professional/Cornell Tech. Course-session and program-specific dates may differ; exam periods are not individual course exam appointments.",
-          "location": "",
-          "url": "https://registrar.cornell.edu/calendars-exams/academic-calendar"
-        },
-        {
           "id": "academic:2026–2027:February Break/No classes",
           "source": "academic",
           "category": "Academic dates",
@@ -282,17 +270,17 @@
       ],
       "academicYear": "2026–2027",
       "window": {
-        "start": "2026-09-12T15:47:17.243Z",
-        "end": "2028-01-15T15:47:17.243Z"
+        "start": "2026-09-21T05:39:08.664Z",
+        "end": "2028-01-24T05:39:08.664Z"
       },
       "excludedCount": 0,
-      "updatedAt": "2026-12-11T15:47:17.243Z",
+      "updatedAt": "2026-12-20T05:39:08.664Z",
       "coverage": {
         "version": 1,
-        "eventCount": 23,
-        "upcomingCount": 23,
-        "previousUpcomingCount": 23,
-        "comparedThrough": "2028-01-12T11:16:51.102Z",
+        "eventCount": 22,
+        "upcomingCount": 22,
+        "previousUpcomingCount": 22,
+        "comparedThrough": "2028-01-15T15:47:17.243Z",
         "warnings": []
       }
     },
@@ -597,6 +585,22 @@
         "title": "Fall 2026: Fall term begins: First-year writing seminar, project session full, regular, and 7 week 1 session instruction begins",
         "start": "2026-08-24",
         "end": "2026-08-25",
+        "allDay": true,
+        "description": "Cornell University Registrar academic calendar. Enrollment opening windows are filtered to Graduate/Professional/Cornell Tech. Course-session and program-specific dates may differ; exam periods are not individual course exam appointments.",
+        "location": "",
+        "url": "https://registrar.cornell.edu/calendars-exams/academic-calendar"
+      }
+    },
+    "calendar-archive-v1:academic:academic%3A2026%E2%80%932027%3AFall%202026%3A%20Final%20exams": {
+      "source": "academic",
+      "archivedAt": "2026-12-20T05:39:08.664Z",
+      "event": {
+        "id": "academic:2026–2027:Fall 2026: Final exams",
+        "source": "academic",
+        "category": "Academic dates",
+        "title": "Fall 2026: Final exams",
+        "start": "2026-12-11",
+        "end": "2026-12-20",
         "allDay": true,
         "description": "Cornell University Registrar academic calendar. Enrollment opening windows are filtered to Graduate/Professional/Cornell Tech. Course-session and program-specific dates may differ; exam periods are not individual course exam appointments.",
         "location": "",
